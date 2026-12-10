@@ -1,21 +1,53 @@
-TAMEEM'S WORLD — MESSAGES ROOM STARTER
+# Tameem's World
 
-Included:
-- Updated index.html: Art Room removed; Letters quick link changed to Messages.
-- Updated style.css: homepage navigation widened/rebalanced. The point-and-click room CSS section was preserved.
-- Existing script.js retained.
-- messages.html/css/js: Messages room interface with 18 selectable avatars, nickname, long message, four card styles, and live preview.
-- assets/avatars: 18 individual pixel-preserving PNG avatar files cropped from the supplied EverFace sprite sheet.
+*A little corner of the internet dedicated to one very interesting human.*
 
-IMPORTANT STATUS
-The Messages page is currently a front-end prototype. Automatic publishing is NOT connected yet. It needs a deployed backend and a Google Sheet. The website can be hosted free on GitHub Pages; Google Apps Script can handle submissions and storage. We should connect and test that backend before sharing the public GitHub Pages URL.
+Welcome to Tameem's World!
 
-SETUP
-1. Keep the folder structure intact when copying files into your project.
-2. Copy the supplied assets/avatars folder into your existing assets folder (merge, do not replace other assets).
-3. Replace index.html, style.css and script.js with the versions in this package.
-4. Add messages.html, messages.css and messages.js to the project root.
-5. Add your chosen background music as assets/music/messages-room.mp3.
-6. Next step: configure the Google Apps Script backend and deploy the site with GitHub Pages.
+This is a personal website built around Tameem, his interests, memories, creative pursuits, and all the little things that make him, well, him.
 
-Do not delete existing Living Room or Memory Room files.
+Part personal website, part digital playground, it's a space where art, music, stories, photographs, and assorted bits of personality come together. Think of it as a house on the internet: a place to wander around, poke your nose into different rooms, discover things, and occasionally stumble across something unexpected.
+
+There's a healthy dose of early-2000s internet nostalgia, pixel art, inspiration from old-school games, and the general belief that websites should be fun to explore.
+
+## Take a look around
+
+The website is divided into different rooms, each with its own character and purpose.
+
+- **The Homepage:** The entrance to Tameem's World and your starting point for exploring.
+- **The Living Room:** The heart of the house. A place to settle in, explore, and find your way around.
+- **The Memory Room:** A collection of photographs, experiences, stories, and moments worth revisiting.
+- **The Messages Room:** A digital message wall where friends and visitors can leave notes, greetings, and messages.
+- **The Art Room:** A space for drawings, creative experiments, and other artistic pursuits.
+- **The Journal:** A home for written entries, thoughts, letters, and assorted musings.
+
+Each room has its own atmosphere, because a little variety never hurt anybody.
+
+## A little about how it's made
+
+Behind the rooms, illustrations, and interactive elements is a combination of:
+
+- HTML
+- CSS
+- JavaScript
+- Google Apps Script
+- Google Sheets
+- GitHub Pages
+
+The goal is to keep things relatively simple while leaving plenty of room for experimentation and new features.
+
+## Still under construction
+
+Tameem's World is an ongoing project. Some rooms are still being furnished, some ideas are waiting to make their debut, and a few things might change along the way.
+
+That's part of the fun.
+
+The intention is for this to be more than a static collection of pages. It's designed to be a little digital space that can grow, collect new memories, showcase creative work, and evolve with time.
+
+## Before you go
+
+Have a look around, explore the rooms, read a few things, and don't be afraid to click on something just because it looks interesting.
+
+After all, what's the point of having a little corner of the internet if you can't have some fun with it?
+
+**Enjoy your stay at Tameem's World.**
