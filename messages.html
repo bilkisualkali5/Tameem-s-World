@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Messages for Tameem</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="messages.css"><script src="messages.js" defer></script>
+</head>
+<body class="messages-page">
+<div class="messages-shell">
+<header class="messages-header">
+  <a class="back-link" href="index.html">← BACK TO HOME</a>
+  <p class="eyebrow">THE PEOPLE WHO MAKE THIS WORLD</p>
+  <h1>LEAVE A LITTLE <span>LOVE NOTE.</span></h1>
+  <p class="intro">A place for your words, memories, jokes and birthday wishes. Leave Tameem something he can come back to.</p>
+</header>
+<main>
+<section class="compose panel">
+  <div class="section-heading"><span>WRITE YOUR MESSAGE</span><span>01 / COMPOSE</span></div>
+  <div class="compose-inner">
+    <div class="field-block"><label>01 — PICK YOUR CHARACTER</label><p class="field-hint">Choose a little face to represent you.</p><div class="avatar-grid" id="avatar-grid" aria-label="Choose an avatar"></div></div>
+    <div class="field-block"><label for="nickname">02 — YOUR NICKNAME</label><input id="nickname" maxlength="32" placeholder="What should we call you?" autocomplete="nickname"></div>
+    <div class="field-block"><label for="message">03 — YOUR MESSAGE</label><p class="field-hint">No need to keep it short. Take your time.</p><textarea id="message" rows="9" maxlength="12000" placeholder="Dear Tameem..." ></textarea><div class="character-count"><span id="word-count">0 words</span><span>12,000 character limit</span></div></div>
+    <div class="field-block"><label>04 — CHOOSE A CARD STYLE</label><p class="field-hint">A little visual personality. Your words stay the focus.</p><div class="theme-options" id="theme-options">
+      <button type="button" class="theme-choice selected" data-theme="classic"><span class="theme-swatch classic-swatch"></span><span>CLASSIC</span></button>
+      <button type="button" class="theme-choice" data-theme="garden"><span class="theme-swatch garden-swatch"></span><span>GARDEN</span></button>
+      <button type="button" class="theme-choice" data-theme="midnight"><span class="theme-swatch midnight-swatch"></span><span>MIDNIGHT</span></button>
+      <button type="button" class="theme-choice" data-theme="postcard"><span class="theme-swatch postcard-swatch"></span><span>POSTCARD</span></button>
+    </div></div>
+    <div class="preview-wrap"><div class="preview-label">LIVE PREVIEW</div><article id="preview-card" class="message-card classic"><div class="card-top"><img id="preview-avatar" src="assets/avatars/avatar-01.png" alt="Selected avatar"><div><h3 id="preview-name">Your nickname</h3><span> A NOTE FOR TAMEEM</span></div></div><p id="preview-message">Your message will appear here as you write. It can be as long as you need.</p><div class="card-footer">FROM SOMEONE IN YOUR CORNER</div></article></div>
+    <button id="submit-message" class="submit-button" type="button">SUBMIT YOUR MESSAGE <span>→</span></button>
+    <p id="submit-status" class="submit-status" role="status">The message wall connection will be enabled during the publishing setup.</p>
+  </div>
+</section>
+<section class="wall-section">
+  <div class="section-heading"><span>THE MESSAGE WALL</span><span>02 / THE COLLECTION</span></div>
+  <p class="wall-intro">Little pieces of love, gathered in one place.</p>
+  <div id="message-wall" class="message-wall"><div class="wall-empty"><span class="empty-mark">✉</span><h2>The first page is waiting.</h2><p>Once the message service is connected, submitted notes will appear here automatically.</p></div></div>
+</section>
+</main>
+<footer class="messages-footer"><span>MADE WITH CARE FOR TAMEEM</span><a href="index.html">RETURN TO HIS WORLD ↑</a></footer>
+</div>
+<audio id="room-audio" loop preload="none"><source src="assets/music/messages-room.mp3" type="audio/mpeg"></audio>
+<button class="sound-toggle" id="sound-toggle" type="button" aria-label="Play or pause room music">▶ ROOM MUSIC</button>
+</body></html>

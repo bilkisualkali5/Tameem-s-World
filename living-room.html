@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Living Room | Tameem's World</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="room-page">
+
+    <main class="game-screen">
+
+        <div class="game-brand">
+            TAMEEM'S WORLD
+            <span>THE LIVING ROOM</span>
+        </div>
+
+        <!-- THE ROOM -->
+        <section class="room-stage" id="room-stage">
+
+            <img
+                src="assets/rooms/living-room.png"
+                alt="Tameem's pixel-art Living Room"
+                class="room-background"
+            >
+
+            <!-- FIREPLACE -->
+            <button
+                class="room-hotspot fireplace-hotspot"
+                data-object="fireplace"
+                data-label="Fireplace"
+                aria-label="Explore the fireplace"
+            ></button>
+
+            <!-- GREEN SOFA -->
+            <button
+                class="room-hotspot sofa-hotspot"
+                data-object="sofa"
+                data-label="The Green Sofa"
+                aria-label="Explore the green sofa"
+            ></button>
+
+            <!-- PLANT BABY -->
+            <button
+                class="room-hotspot plant-hotspot"
+                data-object="plant"
+                data-label="Plant Baby"
+                aria-label="Speak to Plant Baby"
+            ></button>
+
+            <!-- LAMP OF ELSEWHERE -->
+            <button
+                class="room-hotspot lamp-hotspot"
+                id="lamp-hotspot"
+                data-object="lamp"
+                data-label="The Lamp of Elsewhere"
+                aria-label="Investigate the mysterious lamp"
+            ></button>
+
+            <!-- TAMEEM'S ARTWORK -->
+            <button
+                class="room-hotspot art-hotspot"
+                data-object="art"
+                data-label="Picaso who?"
+                aria-label="Open Tameem's artwork gallery"
+            ></button>
+
+        </section>
+
+        <!-- HOVER LABEL -->
+        <div class="object-tooltip" id="object-tooltip"></div>
+
+        <!-- DIALOGUE -->
+        <section class="game-dialogue" id="game-dialogue" hidden>
+
+            <div class="dialogue-heading">
+                <span id="dialogue-title"></span>
+
+                <button
+                    id="dialogue-close"
+                    aria-label="Close dialogue"
+                >×</button>
+            </div>
+
+            <div class="dialogue-content">
+                <p id="dialogue-message"></p>
+            </div>
+
+            <div id="dialogue-extra"></div>
+
+        </section>
+
+        <!-- ARTWORK GALLERY -->
+        <section class="gallery-overlay" id="gallery-overlay" hidden>
+
+            <div class="gallery-panel">
+
+                <button
+                    class="gallery-close"
+                    id="gallery-close"
+                    aria-label="Close gallery"
+                >×</button>
+
+                <p class="gallery-eyebrow">TAMEEM'S ART COLLECTION</p>
+                <h2>Picaso who?</h2>
+                <p class="gallery-intro">
+                    A little gallery of things made by the artist himself.
+                </p>
+
+                <div class="artwork-grid" id="artwork-grid">
+                    <p class="gallery-placeholder">
+                        The gallery is waiting for its artwork.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- DESTINATION MENU -->
+        <section class="destination-menu" id="destination-menu" hidden>
+
+            <div class="destination-panel">
+
+                <button
+                    class="destination-close"
+                    id="destination-close"
+                    aria-label="Close destinations"
+                >×</button>
+
+                <p class="destination-eyebrow">THE LAMP OF ELSEWHERE</p>
+
+                <h2>Where to, traveller?</h2>
+
+                <p>Choose your destination.</p>
+
+                <div class="destination-options">
+
+                    <a href="living-room.html" class="destination-card">
+                        <span>01</span>
+                        <strong>Living Room</strong>
+                        <small>Your starting point</small>
+                    </a>
+
+                    <a href="media-room.html" class="destination-card">
+                        <span>02</span>
+                        <strong>Media Room</strong>
+                        <small>Entertainment and art</small>
+                    </a>
+
+                    <a href="memory-room.html" class="destination-card">
+                        <span>03</span>
+                        <strong>Memory Room</strong>
+                        <small>A collection of us</small>
+                    </a>
+
+                </div>
+    </div>
+
+    </section>
+
+    </main>
+
+    <button id="fireplace-toggle" class="fireplace-toggle">
+        TURN ON FIREPLACE
+    </button>
+
+    <audio id="fireplace-audio"
+           src="assets/music/fireplace-sound.mp3"
+           loop>
+    </audio>
+
+    <script src="living-room.js"></script>
+
+</body>
+</html>
