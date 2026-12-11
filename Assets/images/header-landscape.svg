@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#351522"/><stop offset="1" stop-color="#501b2a"/></linearGradient>
+ <linearGradient id="glow" x2="0" y2="1"><stop stop-color="#45d4bb" stop-opacity=".22"/><stop offset="1" stop-color="#45d4bb" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1600" height="520" fill="url(#sky)"/>
+<rect y="350" width="1600" height="170" fill="url(#glow)"/>
+<!-- distant skyline -->
+<g fill="#211c24" opacity=".92">
+ <path d="M0 330h95v-100h32v-40h24v140h55V270h48v-80h30v-45h22v185h65v-110h35v-70h24v-60h20v240h60v-85h44v-95h25v-40h22v220h90v-120h42v-90h24v-45h23v255h70v-100h45v-80h28v-55h25v235h75v-125h38v-75h25v-45h20v245h80v-95h48v-110h30v-45h22v250h80v-115h35v-80h25v-50h22v245h120v190H0z"/>
+</g>
+<!-- windows -->
+<g fill="#45d4bb" opacity=".62">
+ <path d="M105 250h9v12h-9zm0 26h9v12h-9zm118-30h10v13h-10zm28-62h10v13h-10zm54 35h9v13h-9zm100-45h10v14h-10zm75 62h9v13h-9zm130-55h9v13h-9zm65 45h9v13h-9zm80-80h10v14h-10zm90 75h9v13h-9zm100-50h9v13h-9zm70 40h9v13h-9zm130-90h10v14h-10zm70 68h9v13h-9zm105-32h9v13h-9z"/>
+</g>
+<!-- foreground pixel trees -->
+<g fill="#193e32">
+ <rect x="0" y="355" width="1600" height="165"/>
+ <rect x="30" y="275" width="22" height="140"/><rect x="8" y="250" width="68" height="28"/><rect x="-5" y="285" width="90" height="28"/><rect x="15" y="220" width="58" height="28"/><rect x="-10" y="315" width="100" height="30"/>
+ <rect x="1450" y="280" width="22" height="140"/><rect x="1415" y="250" width="90" height="28"/><rect x="1395" y="285" width="125" height="28"/><rect x="1430" y="220" width="75" height="28"/><rect x="1380" y="315" width="145" height="30"/>
+</g>
+<g fill="#45d4bb" opacity=".78">
+ <rect x="20" y="230" width="45" height="18"/><rect x="2" y="265" width="72" height="18"/><rect x="0" y="300" width="82" height="18"/>
+ <rect x="1440" y="230" width="55" height="18"/><rect x="1410" y="265" width="88" height="18"/><rect x="1398" y="300" width="105" height="18"/>
+</g>
+<!-- pixel path -->
+<path d="M0 440h1600" stroke="#45d4bb" stroke-width="4" opacity=".35"/>
+</svg>

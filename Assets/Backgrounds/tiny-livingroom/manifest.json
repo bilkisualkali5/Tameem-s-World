@@ -1,0 +1,2662 @@
+{
+  "pack": "tiny-livingroom",
+  "name": "Tiny Living Room",
+  "version": "1.1.0",
+  "author": "Junnolu",
+  "gridSize": 16,
+  "palettes": [
+    1,
+    2,
+    3
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "folders": [
+    "palette-1/day/",
+    "palette-1/night/",
+    "palette-2/day/",
+    "palette-2/night/",
+    "palette-3/day/",
+    "palette-3/night/"
+  ],
+  "atlas": {
+    "image": "atlas/objects.png",
+    "json": "atlas/objects.json",
+    "width": 256,
+    "height": 634,
+    "count": 311
+  },
+  "sprites": [
+    {
+      "id": "air-conditioner",
+      "file": "sprites/air-conditioner.png",
+      "width": 32,
+      "height": 13
+    },
+    {
+      "id": "air-conditioner-side",
+      "file": "sprites/air-conditioner-side.png",
+      "width": 8,
+      "height": 26
+    },
+    {
+      "id": "air-conditioner-side-flip",
+      "file": "sprites/air-conditioner-side-flip.png",
+      "width": 8,
+      "height": 26
+    },
+    {
+      "id": "aquarium",
+      "file": "sprites/aquarium.png",
+      "width": 32,
+      "height": 33
+    },
+    {
+      "id": "aquarium-on",
+      "file": "sprites/aquarium-on.png",
+      "width": 32,
+      "height": 33
+    },
+    {
+      "id": "aquarium-side",
+      "file": "sprites/aquarium-side.png",
+      "width": 12,
+      "height": 44
+    },
+    {
+      "id": "aquarium-side-flip",
+      "file": "sprites/aquarium-side-flip.png",
+      "width": 12,
+      "height": 44
+    },
+    {
+      "id": "arc-lamp",
+      "file": "sprites/arc-lamp.png",
+      "width": 30,
+      "height": 42
+    },
+    {
+      "id": "arc-lamp-on",
+      "file": "sprites/arc-lamp-on.png",
+      "width": 30,
+      "height": 42
+    },
+    {
+      "id": "arc-lamp-side",
+      "file": "sprites/arc-lamp-side.png",
+      "width": 13,
+      "height": 42
+    },
+    {
+      "id": "arc-lamp-side-flip",
+      "file": "sprites/arc-lamp-side-flip.png",
+      "width": 13,
+      "height": 42
+    },
+    {
+      "id": "arc-lamp-side-on",
+      "file": "sprites/arc-lamp-side-on.png",
+      "width": 13,
+      "height": 42
+    },
+    {
+      "id": "armchair",
+      "file": "sprites/armchair.png",
+      "width": 24,
+      "height": 28
+    },
+    {
+      "id": "armchair-back",
+      "file": "sprites/armchair-back.png",
+      "width": 24,
+      "height": 28
+    },
+    {
+      "id": "armchair-side",
+      "file": "sprites/armchair-side.png",
+      "width": 18,
+      "height": 35
+    },
+    {
+      "id": "armchair-side-flip",
+      "file": "sprites/armchair-side-flip.png",
+      "width": 18,
+      "height": 35
+    },
+    {
+      "id": "bar-cart",
+      "file": "sprites/bar-cart.png",
+      "width": 26,
+      "height": 24
+    },
+    {
+      "id": "bar-cart-side",
+      "file": "sprites/bar-cart-side.png",
+      "width": 14,
+      "height": 32
+    },
+    {
+      "id": "bar-cart-side-flip",
+      "file": "sprites/bar-cart-side-flip.png",
+      "width": 14,
+      "height": 32
+    },
+    {
+      "id": "beanbag",
+      "file": "sprites/beanbag.png",
+      "width": 22,
+      "height": 20
+    },
+    {
+      "id": "bird-cage",
+      "file": "sprites/bird-cage.png",
+      "width": 18,
+      "height": 36
+    },
+    {
+      "id": "blanket-basket",
+      "file": "sprites/blanket-basket.png",
+      "width": 18,
+      "height": 19
+    },
+    {
+      "id": "blanket-basket-side",
+      "file": "sprites/blanket-basket-side.png",
+      "width": 15,
+      "height": 19
+    },
+    {
+      "id": "blanket-basket-side-flip",
+      "file": "sprites/blanket-basket-side-flip.png",
+      "width": 15,
+      "height": 19
+    },
+    {
+      "id": "board-game",
+      "file": "sprites/board-game.png",
+      "width": 18,
+      "height": 12
+    },
+    {
+      "id": "board-game-side",
+      "file": "sprites/board-game-side.png",
+      "width": 16,
+      "height": 13
+    },
+    {
+      "id": "board-game-side-flip",
+      "file": "sprites/board-game-side-flip.png",
+      "width": 16,
+      "height": 13
+    },
+    {
+      "id": "bonsai",
+      "file": "sprites/bonsai.png",
+      "width": 16,
+      "height": 14
+    },
+    {
+      "id": "bonsai-side",
+      "file": "sprites/bonsai-side.png",
+      "width": 12,
+      "height": 14
+    },
+    {
+      "id": "bonsai-side-flip",
+      "file": "sprites/bonsai-side-flip.png",
+      "width": 12,
+      "height": 14
+    },
+    {
+      "id": "book-pile",
+      "file": "sprites/book-pile.png",
+      "width": 16,
+      "height": 13
+    },
+    {
+      "id": "book-pile-side",
+      "file": "sprites/book-pile-side.png",
+      "width": 13,
+      "height": 14
+    },
+    {
+      "id": "book-pile-side-flip",
+      "file": "sprites/book-pile-side-flip.png",
+      "width": 13,
+      "height": 14
+    },
+    {
+      "id": "bookshelf-wall",
+      "file": "sprites/bookshelf-wall.png",
+      "width": 32,
+      "height": 24
+    },
+    {
+      "id": "bookshelf-wall-empty",
+      "file": "sprites/bookshelf-wall-empty.png",
+      "width": 32,
+      "height": 24
+    },
+    {
+      "id": "bookshelf-wall-side",
+      "file": "sprites/bookshelf-wall-side.png",
+      "width": 11,
+      "height": 37
+    },
+    {
+      "id": "bookshelf-wall-side-flip",
+      "file": "sprites/bookshelf-wall-side-flip.png",
+      "width": 11,
+      "height": 37
+    },
+    {
+      "id": "candles",
+      "file": "sprites/candles.png",
+      "width": 15,
+      "height": 12
+    },
+    {
+      "id": "candles-on",
+      "file": "sprites/candles-on.png",
+      "width": 15,
+      "height": 14
+    },
+    {
+      "id": "cat-tree",
+      "file": "sprites/cat-tree.png",
+      "width": 24,
+      "height": 42
+    },
+    {
+      "id": "cat-tree-side",
+      "file": "sprites/cat-tree-side.png",
+      "width": 12,
+      "height": 48
+    },
+    {
+      "id": "cat-tree-side-flip",
+      "file": "sprites/cat-tree-side-flip.png",
+      "width": 12,
+      "height": 48
+    },
+    {
+      "id": "coasters",
+      "file": "sprites/coasters.png",
+      "width": 11,
+      "height": 8
+    },
+    {
+      "id": "coat-rack",
+      "file": "sprites/coat-rack.png",
+      "width": 16,
+      "height": 38
+    },
+    {
+      "id": "coffee-table",
+      "file": "sprites/coffee-table.png",
+      "width": 32,
+      "height": 15
+    },
+    {
+      "id": "coffee-table-side",
+      "file": "sprites/coffee-table-side.png",
+      "width": 16,
+      "height": 23
+    },
+    {
+      "id": "coffee-table-side-flip",
+      "file": "sprites/coffee-table-side-flip.png",
+      "width": 16,
+      "height": 23
+    },
+    {
+      "id": "console-table",
+      "file": "sprites/console-table.png",
+      "width": 34,
+      "height": 22
+    },
+    {
+      "id": "console-table-drawer-open",
+      "file": "sprites/console-table-drawer-open.png",
+      "width": 34,
+      "height": 22
+    },
+    {
+      "id": "console-table-side",
+      "file": "sprites/console-table-side.png",
+      "width": 10,
+      "height": 35
+    },
+    {
+      "id": "console-table-side-flip",
+      "file": "sprites/console-table-side-flip.png",
+      "width": 10,
+      "height": 35
+    },
+    {
+      "id": "corner-shelf",
+      "file": "sprites/corner-shelf.png",
+      "width": 18,
+      "height": 30
+    },
+    {
+      "id": "display-cabinet",
+      "file": "sprites/display-cabinet.png",
+      "width": 22,
+      "height": 38
+    },
+    {
+      "id": "display-cabinet-door-open",
+      "file": "sprites/display-cabinet-door-open.png",
+      "width": 26,
+      "height": 38
+    },
+    {
+      "id": "display-cabinet-empty",
+      "file": "sprites/display-cabinet-empty.png",
+      "width": 22,
+      "height": 38
+    },
+    {
+      "id": "display-cabinet-side",
+      "file": "sprites/display-cabinet-side.png",
+      "width": 12,
+      "height": 46
+    },
+    {
+      "id": "display-cabinet-side-flip",
+      "file": "sprites/display-cabinet-side-flip.png",
+      "width": 12,
+      "height": 46
+    },
+    {
+      "id": "door",
+      "file": "sprites/door.png",
+      "width": 22,
+      "height": 43
+    },
+    {
+      "id": "door-frame",
+      "file": "sprites/door-frame.png",
+      "width": 32,
+      "height": 64
+    },
+    {
+      "id": "door-open",
+      "file": "sprites/door-open.png",
+      "width": 22,
+      "height": 59
+    },
+    {
+      "id": "door-open-side",
+      "file": "sprites/door-open-side.png",
+      "width": 32,
+      "height": 64
+    },
+    {
+      "id": "door-open-side-flip",
+      "file": "sprites/door-open-side-flip.png",
+      "width": 32,
+      "height": 64
+    },
+    {
+      "id": "door-side",
+      "file": "sprites/door-side.png",
+      "width": 32,
+      "height": 64
+    },
+    {
+      "id": "door-side-flip",
+      "file": "sprites/door-side-flip.png",
+      "width": 32,
+      "height": 64
+    },
+    {
+      "id": "figurine",
+      "file": "sprites/figurine.png",
+      "width": 8,
+      "height": 11
+    },
+    {
+      "id": "figurine-side",
+      "file": "sprites/figurine-side.png",
+      "width": 9,
+      "height": 11
+    },
+    {
+      "id": "figurine-side-flip",
+      "file": "sprites/figurine-side-flip.png",
+      "width": 9,
+      "height": 11
+    },
+    {
+      "id": "fireplace",
+      "file": "sprites/fireplace.png",
+      "width": 34,
+      "height": 32
+    },
+    {
+      "id": "fireplace-off",
+      "file": "sprites/fireplace-off.png",
+      "width": 34,
+      "height": 32
+    },
+    {
+      "id": "fireplace-screen",
+      "file": "sprites/fireplace-screen.png",
+      "width": 30,
+      "height": 16
+    },
+    {
+      "id": "fireplace-screen-side",
+      "file": "sprites/fireplace-screen-side.png",
+      "width": 9,
+      "height": 16
+    },
+    {
+      "id": "fireplace-screen-side-flip",
+      "file": "sprites/fireplace-screen-side-flip.png",
+      "width": 9,
+      "height": 16
+    },
+    {
+      "id": "fireplace-side",
+      "file": "sprites/fireplace-side.png",
+      "width": 11,
+      "height": 48
+    },
+    {
+      "id": "fireplace-side-flip",
+      "file": "sprites/fireplace-side-flip.png",
+      "width": 11,
+      "height": 48
+    },
+    {
+      "id": "fireplace-tool-set",
+      "file": "sprites/fireplace-tool-set.png",
+      "width": 13,
+      "height": 23
+    },
+    {
+      "id": "firewood-basket",
+      "file": "sprites/firewood-basket.png",
+      "width": 18,
+      "height": 15
+    },
+    {
+      "id": "firewood-basket-side",
+      "file": "sprites/firewood-basket-side.png",
+      "width": 13,
+      "height": 15
+    },
+    {
+      "id": "firewood-basket-side-flip",
+      "file": "sprites/firewood-basket-side-flip.png",
+      "width": 13,
+      "height": 15
+    },
+    {
+      "id": "firewood-stack",
+      "file": "sprites/firewood-stack.png",
+      "width": 19,
+      "height": 15
+    },
+    {
+      "id": "firewood-stack-side",
+      "file": "sprites/firewood-stack-side.png",
+      "width": 14,
+      "height": 15
+    },
+    {
+      "id": "firewood-stack-side-flip",
+      "file": "sprites/firewood-stack-side-flip.png",
+      "width": 14,
+      "height": 15
+    },
+    {
+      "id": "flat-tv",
+      "file": "sprites/flat-tv.png",
+      "width": 28,
+      "height": 19
+    },
+    {
+      "id": "flat-tv-back",
+      "file": "sprites/flat-tv-back.png",
+      "width": 28,
+      "height": 19
+    },
+    {
+      "id": "flat-tv-on",
+      "file": "sprites/flat-tv-on.png",
+      "width": 28,
+      "height": 19
+    },
+    {
+      "id": "flat-tv-side",
+      "file": "sprites/flat-tv-side.png",
+      "width": 10,
+      "height": 31
+    },
+    {
+      "id": "flat-tv-side-flip",
+      "file": "sprites/flat-tv-side-flip.png",
+      "width": 10,
+      "height": 31
+    },
+    {
+      "id": "floating-shelf",
+      "file": "sprites/floating-shelf.png",
+      "width": 20,
+      "height": 7
+    },
+    {
+      "id": "floating-shelf-side",
+      "file": "sprites/floating-shelf-side.png",
+      "width": 6,
+      "height": 14
+    },
+    {
+      "id": "floating-shelf-side-flip",
+      "file": "sprites/floating-shelf-side-flip.png",
+      "width": 6,
+      "height": 14
+    },
+    {
+      "id": "floor-cushions",
+      "file": "sprites/floor-cushions.png",
+      "width": 22,
+      "height": 15
+    },
+    {
+      "id": "floor-fan",
+      "file": "sprites/floor-fan.png",
+      "width": 20,
+      "height": 37
+    },
+    {
+      "id": "floor-fan-back",
+      "file": "sprites/floor-fan-back.png",
+      "width": 20,
+      "height": 37
+    },
+    {
+      "id": "floor-fan-side",
+      "file": "sprites/floor-fan-side.png",
+      "width": 14,
+      "height": 37
+    },
+    {
+      "id": "floor-fan-side-flip",
+      "file": "sprites/floor-fan-side-flip.png",
+      "width": 14,
+      "height": 37
+    },
+    {
+      "id": "floor-lamp",
+      "file": "sprites/floor-lamp.png",
+      "width": 14,
+      "height": 36
+    },
+    {
+      "id": "floor-lamp-on",
+      "file": "sprites/floor-lamp-on.png",
+      "width": 14,
+      "height": 36
+    },
+    {
+      "id": "floor-mat",
+      "file": "sprites/floor-mat.png",
+      "width": 28,
+      "height": 11
+    },
+    {
+      "id": "footstool",
+      "file": "sprites/footstool.png",
+      "width": 14,
+      "height": 12
+    },
+    {
+      "id": "footstool-side",
+      "file": "sprites/footstool-side.png",
+      "width": 10,
+      "height": 14
+    },
+    {
+      "id": "footstool-side-flip",
+      "file": "sprites/footstool-side-flip.png",
+      "width": 10,
+      "height": 14
+    },
+    {
+      "id": "framed-botanical",
+      "file": "sprites/framed-botanical.png",
+      "width": 14,
+      "height": 20
+    },
+    {
+      "id": "framed-landscape",
+      "file": "sprites/framed-landscape.png",
+      "width": 26,
+      "height": 18
+    },
+    {
+      "id": "fruit-bowl",
+      "file": "sprites/fruit-bowl.png",
+      "width": 14,
+      "height": 10
+    },
+    {
+      "id": "gallery-frames",
+      "file": "sprites/gallery-frames.png",
+      "width": 30,
+      "height": 16
+    },
+    {
+      "id": "game-console",
+      "file": "sprites/game-console.png",
+      "width": 17,
+      "height": 9
+    },
+    {
+      "id": "game-console-side",
+      "file": "sprites/game-console-side.png",
+      "width": 10,
+      "height": 12
+    },
+    {
+      "id": "game-console-side-flip",
+      "file": "sprites/game-console-side-flip.png",
+      "width": 10,
+      "height": 12
+    },
+    {
+      "id": "game-controller",
+      "file": "sprites/game-controller.png",
+      "width": 13,
+      "height": 8
+    },
+    {
+      "id": "game-controller-side",
+      "file": "sprites/game-controller-side.png",
+      "width": 9,
+      "height": 8
+    },
+    {
+      "id": "game-controller-side-flip",
+      "file": "sprites/game-controller-side-flip.png",
+      "width": 9,
+      "height": 8
+    },
+    {
+      "id": "game-disc-case",
+      "file": "sprites/game-disc-case.png",
+      "width": 9,
+      "height": 11
+    },
+    {
+      "id": "game-disc-case-side",
+      "file": "sprites/game-disc-case-side.png",
+      "width": 4,
+      "height": 14
+    },
+    {
+      "id": "game-disc-case-side-flip",
+      "file": "sprites/game-disc-case-side-flip.png",
+      "width": 4,
+      "height": 14
+    },
+    {
+      "id": "globe",
+      "file": "sprites/globe.png",
+      "width": 12,
+      "height": 16
+    },
+    {
+      "id": "hanging-plant",
+      "file": "sprites/hanging-plant.png",
+      "width": 16,
+      "height": 28
+    },
+    {
+      "id": "headphones",
+      "file": "sprites/headphones.png",
+      "width": 13,
+      "height": 12
+    },
+    {
+      "id": "headphones-side",
+      "file": "sprites/headphones-side.png",
+      "width": 9,
+      "height": 12
+    },
+    {
+      "id": "headphones-side-flip",
+      "file": "sprites/headphones-side-flip.png",
+      "width": 9,
+      "height": 12
+    },
+    {
+      "id": "knitting-basket",
+      "file": "sprites/knitting-basket.png",
+      "width": 16,
+      "height": 14
+    },
+    {
+      "id": "ladder-shelf",
+      "file": "sprites/ladder-shelf.png",
+      "width": 22,
+      "height": 36
+    },
+    {
+      "id": "ladder-shelf-side",
+      "file": "sprites/ladder-shelf-side.png",
+      "width": 14,
+      "height": 40
+    },
+    {
+      "id": "ladder-shelf-side-flip",
+      "file": "sprites/ladder-shelf-side-flip.png",
+      "width": 14,
+      "height": 40
+    },
+    {
+      "id": "lava-lamp",
+      "file": "sprites/lava-lamp.png",
+      "width": 10,
+      "height": 19
+    },
+    {
+      "id": "lava-lamp-on",
+      "file": "sprites/lava-lamp-on.png",
+      "width": 10,
+      "height": 19
+    },
+    {
+      "id": "light-switch",
+      "file": "sprites/light-switch.png",
+      "width": 7,
+      "height": 11
+    },
+    {
+      "id": "light-switch-on",
+      "file": "sprites/light-switch-on.png",
+      "width": 7,
+      "height": 11
+    },
+    {
+      "id": "loveseat",
+      "file": "sprites/loveseat.png",
+      "width": 34,
+      "height": 24
+    },
+    {
+      "id": "loveseat-back",
+      "file": "sprites/loveseat-back.png",
+      "width": 34,
+      "height": 24
+    },
+    {
+      "id": "loveseat-side",
+      "file": "sprites/loveseat-side.png",
+      "width": 18,
+      "height": 32
+    },
+    {
+      "id": "loveseat-side-flip",
+      "file": "sprites/loveseat-side-flip.png",
+      "width": 18,
+      "height": 32
+    },
+    {
+      "id": "low-bookcase",
+      "file": "sprites/low-bookcase.png",
+      "width": 28,
+      "height": 18
+    },
+    {
+      "id": "low-bookcase-empty",
+      "file": "sprites/low-bookcase-empty.png",
+      "width": 28,
+      "height": 18
+    },
+    {
+      "id": "low-bookcase-side",
+      "file": "sprites/low-bookcase-side.png",
+      "width": 12,
+      "height": 26
+    },
+    {
+      "id": "low-bookcase-side-flip",
+      "file": "sprites/low-bookcase-side-flip.png",
+      "width": 12,
+      "height": 26
+    },
+    {
+      "id": "magazine-rack",
+      "file": "sprites/magazine-rack.png",
+      "width": 14,
+      "height": 15
+    },
+    {
+      "id": "magazine-rack-side",
+      "file": "sprites/magazine-rack-side.png",
+      "width": 10,
+      "height": 16
+    },
+    {
+      "id": "magazine-rack-side-flip",
+      "file": "sprites/magazine-rack-side-flip.png",
+      "width": 10,
+      "height": 16
+    },
+    {
+      "id": "magazine-stack",
+      "file": "sprites/magazine-stack.png",
+      "width": 14,
+      "height": 11
+    },
+    {
+      "id": "magazine-stack-side",
+      "file": "sprites/magazine-stack-side.png",
+      "width": 11,
+      "height": 13
+    },
+    {
+      "id": "magazine-stack-side-flip",
+      "file": "sprites/magazine-stack-side-flip.png",
+      "width": 11,
+      "height": 13
+    },
+    {
+      "id": "nesting-tables",
+      "file": "sprites/nesting-tables.png",
+      "width": 28,
+      "height": 19
+    },
+    {
+      "id": "nesting-tables-side",
+      "file": "sprites/nesting-tables-side.png",
+      "width": 15,
+      "height": 24
+    },
+    {
+      "id": "nesting-tables-side-flip",
+      "file": "sprites/nesting-tables-side-flip.png",
+      "width": 15,
+      "height": 24
+    },
+    {
+      "id": "ottoman",
+      "file": "sprites/ottoman.png",
+      "width": 22,
+      "height": 14
+    },
+    {
+      "id": "ottoman-side",
+      "file": "sprites/ottoman-side.png",
+      "width": 14,
+      "height": 18
+    },
+    {
+      "id": "ottoman-side-flip",
+      "file": "sprites/ottoman-side-flip.png",
+      "width": 14,
+      "height": 18
+    },
+    {
+      "id": "pendant-lamp",
+      "file": "sprites/pendant-lamp.png",
+      "width": 16,
+      "height": 20
+    },
+    {
+      "id": "pendant-lamp-on",
+      "file": "sprites/pendant-lamp-on.png",
+      "width": 16,
+      "height": 20
+    },
+    {
+      "id": "pendulum-clock",
+      "file": "sprites/pendulum-clock.png",
+      "width": 14,
+      "height": 26
+    },
+    {
+      "id": "pendulum-clock-side",
+      "file": "sprites/pendulum-clock-side.png",
+      "width": 8,
+      "height": 30
+    },
+    {
+      "id": "pendulum-clock-side-flip",
+      "file": "sprites/pendulum-clock-side-flip.png",
+      "width": 8,
+      "height": 30
+    },
+    {
+      "id": "photo-frame",
+      "file": "sprites/photo-frame.png",
+      "width": 10,
+      "height": 12
+    },
+    {
+      "id": "photo-frame-side",
+      "file": "sprites/photo-frame-side.png",
+      "width": 7,
+      "height": 12
+    },
+    {
+      "id": "photo-frame-side-flip",
+      "file": "sprites/photo-frame-side-flip.png",
+      "width": 7,
+      "height": 12
+    },
+    {
+      "id": "plant-big",
+      "file": "sprites/plant-big.png",
+      "width": 20,
+      "height": 32
+    },
+    {
+      "id": "plant-shelf",
+      "file": "sprites/plant-shelf.png",
+      "width": 30,
+      "height": 18
+    },
+    {
+      "id": "plant-shelf-empty",
+      "file": "sprites/plant-shelf-empty.png",
+      "width": 30,
+      "height": 9
+    },
+    {
+      "id": "plant-shelf-side",
+      "file": "sprites/plant-shelf-side.png",
+      "width": 10,
+      "height": 30
+    },
+    {
+      "id": "plant-shelf-side-flip",
+      "file": "sprites/plant-shelf-side-flip.png",
+      "width": 10,
+      "height": 30
+    },
+    {
+      "id": "poster",
+      "file": "sprites/poster.png",
+      "width": 18,
+      "height": 24
+    },
+    {
+      "id": "pouf",
+      "file": "sprites/pouf.png",
+      "width": 16,
+      "height": 13
+    },
+    {
+      "id": "puzzle-box",
+      "file": "sprites/puzzle-box.png",
+      "width": 16,
+      "height": 10
+    },
+    {
+      "id": "puzzle-box-side",
+      "file": "sprites/puzzle-box-side.png",
+      "width": 12,
+      "height": 12
+    },
+    {
+      "id": "puzzle-box-side-flip",
+      "file": "sprites/puzzle-box-side-flip.png",
+      "width": 12,
+      "height": 12
+    },
+    {
+      "id": "radiator",
+      "file": "sprites/radiator.png",
+      "width": 28,
+      "height": 19
+    },
+    {
+      "id": "radiator-side",
+      "file": "sprites/radiator-side.png",
+      "width": 8,
+      "height": 29
+    },
+    {
+      "id": "radiator-side-flip",
+      "file": "sprites/radiator-side-flip.png",
+      "width": 8,
+      "height": 29
+    },
+    {
+      "id": "recliner",
+      "file": "sprites/recliner.png",
+      "width": 26,
+      "height": 25
+    },
+    {
+      "id": "recliner-back",
+      "file": "sprites/recliner-back.png",
+      "width": 26,
+      "height": 25
+    },
+    {
+      "id": "recliner-side",
+      "file": "sprites/recliner-side.png",
+      "width": 19,
+      "height": 27
+    },
+    {
+      "id": "recliner-side-flip",
+      "file": "sprites/recliner-side-flip.png",
+      "width": 19,
+      "height": 27
+    },
+    {
+      "id": "record-cabinet",
+      "file": "sprites/record-cabinet.png",
+      "width": 28,
+      "height": 24
+    },
+    {
+      "id": "record-cabinet-door-open",
+      "file": "sprites/record-cabinet-door-open.png",
+      "width": 32,
+      "height": 24
+    },
+    {
+      "id": "record-cabinet-side",
+      "file": "sprites/record-cabinet-side.png",
+      "width": 14,
+      "height": 29
+    },
+    {
+      "id": "record-cabinet-side-flip",
+      "file": "sprites/record-cabinet-side-flip.png",
+      "width": 14,
+      "height": 29
+    },
+    {
+      "id": "record-stack",
+      "file": "sprites/record-stack.png",
+      "width": 14,
+      "height": 12
+    },
+    {
+      "id": "record-stack-side",
+      "file": "sprites/record-stack-side.png",
+      "width": 12,
+      "height": 12
+    },
+    {
+      "id": "record-stack-side-flip",
+      "file": "sprites/record-stack-side-flip.png",
+      "width": 12,
+      "height": 12
+    },
+    {
+      "id": "remote",
+      "file": "sprites/remote.png",
+      "width": 7,
+      "height": 12
+    },
+    {
+      "id": "remote-holder",
+      "file": "sprites/remote-holder.png",
+      "width": 12,
+      "height": 13
+    },
+    {
+      "id": "remote-holder-side",
+      "file": "sprites/remote-holder-side.png",
+      "width": 8,
+      "height": 15
+    },
+    {
+      "id": "remote-holder-side-flip",
+      "file": "sprites/remote-holder-side-flip.png",
+      "width": 8,
+      "height": 15
+    },
+    {
+      "id": "remote-side",
+      "file": "sprites/remote-side.png",
+      "width": 12,
+      "height": 6
+    },
+    {
+      "id": "remote-side-flip",
+      "file": "sprites/remote-side-flip.png",
+      "width": 12,
+      "height": 6
+    },
+    {
+      "id": "rocking-chair",
+      "file": "sprites/rocking-chair.png",
+      "width": 20,
+      "height": 31
+    },
+    {
+      "id": "rocking-chair-back",
+      "file": "sprites/rocking-chair-back.png",
+      "width": 20,
+      "height": 31
+    },
+    {
+      "id": "rocking-chair-side",
+      "file": "sprites/rocking-chair-side.png",
+      "width": 22,
+      "height": 33
+    },
+    {
+      "id": "rocking-chair-side-flip",
+      "file": "sprites/rocking-chair-side-flip.png",
+      "width": 22,
+      "height": 33
+    },
+    {
+      "id": "room-divider",
+      "file": "sprites/room-divider.png",
+      "width": 38,
+      "height": 36
+    },
+    {
+      "id": "room-divider-side",
+      "file": "sprites/room-divider-side.png",
+      "width": 11,
+      "height": 48
+    },
+    {
+      "id": "room-divider-side-flip",
+      "file": "sprites/room-divider-side-flip.png",
+      "width": 11,
+      "height": 48
+    },
+    {
+      "id": "rug",
+      "file": "sprites/rug.png",
+      "width": 42,
+      "height": 16
+    },
+    {
+      "id": "sectional-sofa",
+      "file": "sprites/sectional-sofa.png",
+      "width": 54,
+      "height": 31
+    },
+    {
+      "id": "sectional-sofa-back",
+      "file": "sprites/sectional-sofa-back.png",
+      "width": 54,
+      "height": 26
+    },
+    {
+      "id": "sectional-sofa-side",
+      "file": "sprites/sectional-sofa-side.png",
+      "width": 26,
+      "height": 40
+    },
+    {
+      "id": "sectional-sofa-side-flip",
+      "file": "sprites/sectional-sofa-side-flip.png",
+      "width": 26,
+      "height": 40
+    },
+    {
+      "id": "serving-tray",
+      "file": "sprites/serving-tray.png",
+      "width": 20,
+      "height": 10
+    },
+    {
+      "id": "serving-tray-side",
+      "file": "sprites/serving-tray-side.png",
+      "width": 14,
+      "height": 14
+    },
+    {
+      "id": "serving-tray-side-flip",
+      "file": "sprites/serving-tray-side-flip.png",
+      "width": 14,
+      "height": 14
+    },
+    {
+      "id": "side-table",
+      "file": "sprites/side-table.png",
+      "width": 16,
+      "height": 20
+    },
+    {
+      "id": "side-table-drawer-open",
+      "file": "sprites/side-table-drawer-open.png",
+      "width": 16,
+      "height": 20
+    },
+    {
+      "id": "side-table-side",
+      "file": "sprites/side-table-side.png",
+      "width": 12,
+      "height": 22
+    },
+    {
+      "id": "side-table-side-flip",
+      "file": "sprites/side-table-side-flip.png",
+      "width": 12,
+      "height": 22
+    },
+    {
+      "id": "sideboard",
+      "file": "sprites/sideboard.png",
+      "width": 42,
+      "height": 22
+    },
+    {
+      "id": "sideboard-door-open",
+      "file": "sprites/sideboard-door-open.png",
+      "width": 46,
+      "height": 22
+    },
+    {
+      "id": "sideboard-drawer-open",
+      "file": "sprites/sideboard-drawer-open.png",
+      "width": 42,
+      "height": 22
+    },
+    {
+      "id": "sideboard-side",
+      "file": "sprites/sideboard-side.png",
+      "width": 14,
+      "height": 36
+    },
+    {
+      "id": "sideboard-side-flip",
+      "file": "sprites/sideboard-side-flip.png",
+      "width": 14,
+      "height": 36
+    },
+    {
+      "id": "small-storage-box",
+      "file": "sprites/small-storage-box.png",
+      "width": 12,
+      "height": 11
+    },
+    {
+      "id": "small-storage-box-side",
+      "file": "sprites/small-storage-box-side.png",
+      "width": 8,
+      "height": 12
+    },
+    {
+      "id": "small-storage-box-side-flip",
+      "file": "sprites/small-storage-box-side-flip.png",
+      "width": 8,
+      "height": 12
+    },
+    {
+      "id": "snack-bowl",
+      "file": "sprites/snack-bowl.png",
+      "width": 14,
+      "height": 11
+    },
+    {
+      "id": "sofa",
+      "file": "sprites/sofa.png",
+      "width": 46,
+      "height": 24
+    },
+    {
+      "id": "sofa-back",
+      "file": "sprites/sofa-back.png",
+      "width": 46,
+      "height": 24
+    },
+    {
+      "id": "sofa-side",
+      "file": "sprites/sofa-side.png",
+      "width": 18,
+      "height": 38
+    },
+    {
+      "id": "sofa-side-flip",
+      "file": "sprites/sofa-side-flip.png",
+      "width": 18,
+      "height": 38
+    },
+    {
+      "id": "soundbar",
+      "file": "sprites/soundbar.png",
+      "width": 28,
+      "height": 7
+    },
+    {
+      "id": "soundbar-side",
+      "file": "sprites/soundbar-side.png",
+      "width": 7,
+      "height": 18
+    },
+    {
+      "id": "soundbar-side-flip",
+      "file": "sprites/soundbar-side-flip.png",
+      "width": 7,
+      "height": 18
+    },
+    {
+      "id": "speaker",
+      "file": "sprites/speaker.png",
+      "width": 10,
+      "height": 15
+    },
+    {
+      "id": "speaker-back",
+      "file": "sprites/speaker-back.png",
+      "width": 10,
+      "height": 15
+    },
+    {
+      "id": "speaker-side",
+      "file": "sprites/speaker-side.png",
+      "width": 8,
+      "height": 17
+    },
+    {
+      "id": "speaker-side-flip",
+      "file": "sprites/speaker-side-flip.png",
+      "width": 8,
+      "height": 17
+    },
+    {
+      "id": "steaming-mug",
+      "file": "sprites/steaming-mug.png",
+      "width": 8,
+      "height": 11
+    },
+    {
+      "id": "storage-basket",
+      "file": "sprites/storage-basket.png",
+      "width": 18,
+      "height": 13
+    },
+    {
+      "id": "storage-basket-side",
+      "file": "sprites/storage-basket-side.png",
+      "width": 13,
+      "height": 13
+    },
+    {
+      "id": "storage-basket-side-flip",
+      "file": "sprites/storage-basket-side-flip.png",
+      "width": 13,
+      "height": 13
+    },
+    {
+      "id": "string-lights",
+      "file": "sprites/string-lights.png",
+      "width": 45,
+      "height": 11
+    },
+    {
+      "id": "string-lights-on",
+      "file": "sprites/string-lights-on.png",
+      "width": 45,
+      "height": 11
+    },
+    {
+      "id": "subwoofer",
+      "file": "sprites/subwoofer.png",
+      "width": 14,
+      "height": 17
+    },
+    {
+      "id": "subwoofer-side",
+      "file": "sprites/subwoofer-side.png",
+      "width": 12,
+      "height": 18
+    },
+    {
+      "id": "subwoofer-side-flip",
+      "file": "sprites/subwoofer-side-flip.png",
+      "width": 12,
+      "height": 18
+    },
+    {
+      "id": "succulent",
+      "file": "sprites/succulent.png",
+      "width": 10,
+      "height": 10
+    },
+    {
+      "id": "sunburst-mirror",
+      "file": "sprites/sunburst-mirror.png",
+      "width": 20,
+      "height": 20
+    },
+    {
+      "id": "table-clock",
+      "file": "sprites/table-clock.png",
+      "width": 10,
+      "height": 12
+    },
+    {
+      "id": "table-clock-side",
+      "file": "sprites/table-clock-side.png",
+      "width": 7,
+      "height": 12
+    },
+    {
+      "id": "table-clock-side-flip",
+      "file": "sprites/table-clock-side-flip.png",
+      "width": 7,
+      "height": 12
+    },
+    {
+      "id": "table-lamp",
+      "file": "sprites/table-lamp.png",
+      "width": 14,
+      "height": 19
+    },
+    {
+      "id": "table-lamp-on",
+      "file": "sprites/table-lamp-on.png",
+      "width": 14,
+      "height": 19
+    },
+    {
+      "id": "table-runner",
+      "file": "sprites/table-runner.png",
+      "width": 34,
+      "height": 8
+    },
+    {
+      "id": "tall-bookcase",
+      "file": "sprites/tall-bookcase.png",
+      "width": 24,
+      "height": 40
+    },
+    {
+      "id": "tall-bookcase-empty",
+      "file": "sprites/tall-bookcase-empty.png",
+      "width": 24,
+      "height": 40
+    },
+    {
+      "id": "tall-bookcase-side",
+      "file": "sprites/tall-bookcase-side.png",
+      "width": 9,
+      "height": 48
+    },
+    {
+      "id": "tall-bookcase-side-flip",
+      "file": "sprites/tall-bookcase-side-flip.png",
+      "width": 9,
+      "height": 48
+    },
+    {
+      "id": "tea-set",
+      "file": "sprites/tea-set.png",
+      "width": 24,
+      "height": 12
+    },
+    {
+      "id": "tea-set-side",
+      "file": "sprites/tea-set-side.png",
+      "width": 17,
+      "height": 15
+    },
+    {
+      "id": "tea-set-side-flip",
+      "file": "sprites/tea-set-side-flip.png",
+      "width": 17,
+      "height": 15
+    },
+    {
+      "id": "thermostat",
+      "file": "sprites/thermostat.png",
+      "width": 11,
+      "height": 11
+    },
+    {
+      "id": "thermostat-side",
+      "file": "sprites/thermostat-side.png",
+      "width": 6,
+      "height": 13
+    },
+    {
+      "id": "thermostat-side-flip",
+      "file": "sprites/thermostat-side-flip.png",
+      "width": 6,
+      "height": 13
+    },
+    {
+      "id": "throw-blanket",
+      "file": "sprites/throw-blanket.png",
+      "width": 18,
+      "height": 11
+    },
+    {
+      "id": "throw-blanket-side",
+      "file": "sprites/throw-blanket-side.png",
+      "width": 11,
+      "height": 15
+    },
+    {
+      "id": "throw-blanket-side-flip",
+      "file": "sprites/throw-blanket-side-flip.png",
+      "width": 11,
+      "height": 15
+    },
+    {
+      "id": "throw-pillow",
+      "file": "sprites/throw-pillow.png",
+      "width": 13,
+      "height": 12
+    },
+    {
+      "id": "tissue-box",
+      "file": "sprites/tissue-box.png",
+      "width": 11,
+      "height": 10
+    },
+    {
+      "id": "tissue-box-side",
+      "file": "sprites/tissue-box-side.png",
+      "width": 8,
+      "height": 11
+    },
+    {
+      "id": "tissue-box-side-flip",
+      "file": "sprites/tissue-box-side-flip.png",
+      "width": 8,
+      "height": 11
+    },
+    {
+      "id": "turntable",
+      "file": "sprites/turntable.png",
+      "width": 18,
+      "height": 12
+    },
+    {
+      "id": "turntable-side",
+      "file": "sprites/turntable-side.png",
+      "width": 12,
+      "height": 14
+    },
+    {
+      "id": "turntable-side-flip",
+      "file": "sprites/turntable-side-flip.png",
+      "width": 12,
+      "height": 14
+    },
+    {
+      "id": "tv-stand",
+      "file": "sprites/tv-stand.png",
+      "width": 38,
+      "height": 17
+    },
+    {
+      "id": "tv-stand-drawer-open",
+      "file": "sprites/tv-stand-drawer-open.png",
+      "width": 38,
+      "height": 18
+    },
+    {
+      "id": "tv-stand-side",
+      "file": "sprites/tv-stand-side.png",
+      "width": 14,
+      "height": 29
+    },
+    {
+      "id": "tv-stand-side-flip",
+      "file": "sprites/tv-stand-side-flip.png",
+      "width": 14,
+      "height": 29
+    },
+    {
+      "id": "umbrella-stand",
+      "file": "sprites/umbrella-stand.png",
+      "width": 13,
+      "height": 24
+    },
+    {
+      "id": "upright-piano",
+      "file": "sprites/upright-piano.png",
+      "width": 34,
+      "height": 36
+    },
+    {
+      "id": "upright-piano-side",
+      "file": "sprites/upright-piano-side.png",
+      "width": 16,
+      "height": 46
+    },
+    {
+      "id": "upright-piano-side-flip",
+      "file": "sprites/upright-piano-side-flip.png",
+      "width": 16,
+      "height": 46
+    },
+    {
+      "id": "vase",
+      "file": "sprites/vase.png",
+      "width": 11,
+      "height": 16
+    },
+    {
+      "id": "vintage-radio",
+      "file": "sprites/vintage-radio.png",
+      "width": 16,
+      "height": 12
+    },
+    {
+      "id": "vintage-radio-side",
+      "file": "sprites/vintage-radio-side.png",
+      "width": 9,
+      "height": 18
+    },
+    {
+      "id": "vintage-radio-side-flip",
+      "file": "sprites/vintage-radio-side-flip.png",
+      "width": 9,
+      "height": 18
+    },
+    {
+      "id": "vinyl-crate",
+      "file": "sprites/vinyl-crate.png",
+      "width": 18,
+      "height": 15
+    },
+    {
+      "id": "vinyl-crate-side",
+      "file": "sprites/vinyl-crate-side.png",
+      "width": 12,
+      "height": 15
+    },
+    {
+      "id": "vinyl-crate-side-flip",
+      "file": "sprites/vinyl-crate-side-flip.png",
+      "width": 12,
+      "height": 15
+    },
+    {
+      "id": "wall-calendar",
+      "file": "sprites/wall-calendar.png",
+      "width": 14,
+      "height": 20
+    },
+    {
+      "id": "wall-clock",
+      "file": "sprites/wall-clock.png",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "wall-outlet",
+      "file": "sprites/wall-outlet.png",
+      "width": 7,
+      "height": 11
+    },
+    {
+      "id": "wall-sconce",
+      "file": "sprites/wall-sconce.png",
+      "width": 11,
+      "height": 16
+    },
+    {
+      "id": "wall-sconce-on",
+      "file": "sprites/wall-sconce-on.png",
+      "width": 11,
+      "height": 16
+    },
+    {
+      "id": "wall-sconce-side",
+      "file": "sprites/wall-sconce-side.png",
+      "width": 13,
+      "height": 16
+    },
+    {
+      "id": "wall-sconce-side-flip",
+      "file": "sprites/wall-sconce-side-flip.png",
+      "width": 13,
+      "height": 16
+    },
+    {
+      "id": "wall-sconce-side-on",
+      "file": "sprites/wall-sconce-side-on.png",
+      "width": 13,
+      "height": 16
+    },
+    {
+      "id": "wall-shelf-long",
+      "file": "sprites/wall-shelf-long.png",
+      "width": 40,
+      "height": 8
+    },
+    {
+      "id": "wall-shelf-long-side",
+      "file": "sprites/wall-shelf-long-side.png",
+      "width": 6,
+      "height": 25
+    },
+    {
+      "id": "wall-shelf-long-side-flip",
+      "file": "sprites/wall-shelf-long-side-flip.png",
+      "width": 6,
+      "height": 25
+    },
+    {
+      "id": "wall-tv",
+      "file": "sprites/wall-tv.png",
+      "width": 36,
+      "height": 22
+    },
+    {
+      "id": "wall-tv-on",
+      "file": "sprites/wall-tv-on.png",
+      "width": 36,
+      "height": 22
+    },
+    {
+      "id": "window",
+      "file": "sprites/window.png",
+      "width": 26,
+      "height": 27
+    },
+    {
+      "id": "window-curtains",
+      "file": "sprites/window-curtains.png",
+      "width": 34,
+      "height": 32
+    },
+    {
+      "id": "window-curtains-closed",
+      "file": "sprites/window-curtains-closed.png",
+      "width": 34,
+      "height": 32
+    },
+    {
+      "id": "window-curtains-closed-night",
+      "file": "sprites/window-curtains-closed-night.png",
+      "width": 34,
+      "height": 32
+    },
+    {
+      "id": "window-curtains-night",
+      "file": "sprites/window-curtains-night.png",
+      "width": 34,
+      "height": 32
+    },
+    {
+      "id": "window-curtains-night-moon",
+      "file": "sprites/window-curtains-night-moon.png",
+      "width": 34,
+      "height": 32
+    },
+    {
+      "id": "window-curtains-night-stars",
+      "file": "sprites/window-curtains-night-stars.png",
+      "width": 34,
+      "height": 32
+    },
+    {
+      "id": "window-night",
+      "file": "sprites/window-night.png",
+      "width": 26,
+      "height": 27
+    },
+    {
+      "id": "window-night-moon",
+      "file": "sprites/window-night-moon.png",
+      "width": 26,
+      "height": 27
+    },
+    {
+      "id": "window-night-stars",
+      "file": "sprites/window-night-stars.png",
+      "width": 26,
+      "height": 27
+    },
+    {
+      "id": "wine-set",
+      "file": "sprites/wine-set.png",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "wine-set-side",
+      "file": "sprites/wine-set-side.png",
+      "width": 11,
+      "height": 16
+    },
+    {
+      "id": "wine-set-side-flip",
+      "file": "sprites/wine-set-side-flip.png",
+      "width": 11,
+      "height": 16
+    },
+    {
+      "id": "shadow-8x4",
+      "file": "sprites/shadow-8x4.png",
+      "width": 8,
+      "height": 4,
+      "shadow": true
+    },
+    {
+      "id": "shadow-12x6",
+      "file": "sprites/shadow-12x6.png",
+      "width": 12,
+      "height": 6,
+      "shadow": true
+    },
+    {
+      "id": "shadow-16x6",
+      "file": "sprites/shadow-16x6.png",
+      "width": 16,
+      "height": 6,
+      "shadow": true
+    },
+    {
+      "id": "shadow-20x8",
+      "file": "sprites/shadow-20x8.png",
+      "width": 20,
+      "height": 8,
+      "shadow": true
+    },
+    {
+      "id": "shadow-24x8",
+      "file": "sprites/shadow-24x8.png",
+      "width": 24,
+      "height": 8,
+      "shadow": true
+    },
+    {
+      "id": "shadow-32x10",
+      "file": "sprites/shadow-32x10.png",
+      "width": 32,
+      "height": 10,
+      "shadow": true
+    },
+    {
+      "id": "shadow-40x10",
+      "file": "sprites/shadow-40x10.png",
+      "width": 40,
+      "height": 10,
+      "shadow": true
+    },
+    {
+      "id": "shadow-48x12",
+      "file": "sprites/shadow-48x12.png",
+      "width": 48,
+      "height": 12,
+      "shadow": true
+    },
+    {
+      "id": "shadow-56x12",
+      "file": "sprites/shadow-56x12.png",
+      "width": 56,
+      "height": 12,
+      "shadow": true
+    },
+    {
+      "id": "shadow-64x14",
+      "file": "sprites/shadow-64x14.png",
+      "width": 64,
+      "height": 14,
+      "shadow": true
+    }
+  ],
+  "tilesets": [
+    {
+      "id": "floor-carpet",
+      "name": "floor-carpet",
+      "image": "tilesets/floor-carpet.png",
+      "json": "tilesets/floor-carpet.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": [
+        "tiles/floor-carpet.png"
+      ]
+    },
+    {
+      "id": "floor-herringbone",
+      "name": "floor-herringbone",
+      "image": "tilesets/floor-herringbone.png",
+      "json": "tilesets/floor-herringbone.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": [
+        "tiles/floor-herringbone.png"
+      ]
+    },
+    {
+      "id": "floor-shadow",
+      "name": "floor-shadow",
+      "image": "tilesets/floor-shadow.png",
+      "json": "tilesets/floor-shadow.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": [
+        "tiles/floor-shadow-top.png",
+        "tiles/floor-shadow-left.png",
+        "tiles/floor-shadow-top-left.png"
+      ]
+    },
+    {
+      "id": "floor-shadow-angled",
+      "name": "floor-shadow-angled",
+      "image": "tilesets/floor-shadow-angled.png",
+      "json": "tilesets/floor-shadow-angled.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": [
+        "tiles/floor-shadow-left-angled.png",
+        "tiles/floor-shadow-top-left-angled.png"
+      ]
+    },
+    {
+      "id": "wall-cap",
+      "name": "wall-cap",
+      "image": "tilesets/wall-cap.png",
+      "json": "tilesets/wall-cap.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": [
+        "tiles/wall-cap-h.png",
+        "tiles/wall-cap-v.png",
+        "tiles/wall-cap-corner-tl.png",
+        "tiles/wall-cap-corner-tr.png",
+        "tiles/wall-cap-corner-bl.png",
+        "tiles/wall-cap-corner-br.png",
+        "tiles/wall-cap-t-up.png",
+        "tiles/wall-cap-t-down.png",
+        "tiles/wall-cap-t-left.png",
+        "tiles/wall-cap-t-right.png",
+        "tiles/wall-cap-cross.png",
+        "tiles/wall-cap-end-left.png",
+        "tiles/wall-cap-end-right.png",
+        "tiles/wall-cap-end-top.png",
+        "tiles/wall-cap-end-bottom.png"
+      ]
+    },
+    {
+      "id": "wall-face",
+      "name": "wall-face",
+      "image": "tilesets/wall-face.png",
+      "json": "tilesets/wall-face.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": [
+        "tiles/wall-face-top-left.png",
+        "tiles/wall-face-top.png",
+        "tiles/wall-face-top-right.png",
+        "tiles/wall-face-left.png",
+        "tiles/wall-face-mid.png",
+        "tiles/wall-face-right.png",
+        "tiles/wall-face-bottom-left.png",
+        "tiles/wall-face-bottom.png",
+        "tiles/wall-face-bottom-right.png"
+      ]
+    },
+    {
+      "id": "wall-face-brick",
+      "name": "wall-face-brick",
+      "image": "tilesets/wall-face-brick.png",
+      "json": "tilesets/wall-face-brick.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": [
+        "tiles/wall-face-brick-top-left.png",
+        "tiles/wall-face-brick-top.png",
+        "tiles/wall-face-brick-top-right.png",
+        "tiles/wall-face-brick-left.png",
+        "tiles/wall-face-brick-mid.png",
+        "tiles/wall-face-brick-right.png",
+        "tiles/wall-face-brick-bottom-left.png",
+        "tiles/wall-face-brick-bottom.png",
+        "tiles/wall-face-brick-bottom-right.png"
+      ]
+    },
+    {
+      "id": "wall-face-wainscot",
+      "name": "wall-face-wainscot",
+      "image": "tilesets/wall-face-wainscot.png",
+      "json": "tilesets/wall-face-wainscot.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": [
+        "tiles/wall-face-wainscot-top-left.png",
+        "tiles/wall-face-wainscot-top.png",
+        "tiles/wall-face-wainscot-top-right.png",
+        "tiles/wall-face-wainscot-left.png",
+        "tiles/wall-face-wainscot-mid.png",
+        "tiles/wall-face-wainscot-right.png",
+        "tiles/wall-face-wainscot-bottom-left.png",
+        "tiles/wall-face-wainscot-bottom.png",
+        "tiles/wall-face-wainscot-bottom-right.png"
+      ]
+    },
+    {
+      "id": "wall-face-wallpaper",
+      "name": "wall-face-wallpaper",
+      "image": "tilesets/wall-face-wallpaper.png",
+      "json": "tilesets/wall-face-wallpaper.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": [
+        "tiles/wall-face-wallpaper-top-left.png",
+        "tiles/wall-face-wallpaper-top.png",
+        "tiles/wall-face-wallpaper-top-right.png",
+        "tiles/wall-face-wallpaper-left.png",
+        "tiles/wall-face-wallpaper-mid.png",
+        "tiles/wall-face-wallpaper-right.png",
+        "tiles/wall-face-wallpaper-bottom-left.png",
+        "tiles/wall-face-wallpaper-bottom.png",
+        "tiles/wall-face-wallpaper-bottom-right.png"
+      ]
+    },
+    {
+      "id": "wall-side",
+      "name": "wall-side",
+      "image": "tilesets/wall-side.png",
+      "json": "tilesets/wall-side.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": [
+        "tiles/wall-face-top-corner-left.png",
+        "tiles/wall-face-mid-corner-left.png",
+        "tiles/wall-face-bottom-corner-left.png",
+        "tiles/wall-side-mid-left.png",
+        "tiles/wall-side-bottom-left.png",
+        "tiles/wall-face-top-corner-right.png",
+        "tiles/wall-face-mid-corner-right.png",
+        "tiles/wall-face-bottom-corner-right.png",
+        "tiles/wall-side-mid-right.png",
+        "tiles/wall-side-bottom-right.png"
+      ]
+    },
+    {
+      "id": "wall-side-brick",
+      "name": "wall-side-brick",
+      "image": "tilesets/wall-side-brick.png",
+      "json": "tilesets/wall-side-brick.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": [
+        "tiles/wall-face-brick-top-corner-left.png",
+        "tiles/wall-face-brick-mid-corner-left.png",
+        "tiles/wall-face-brick-bottom-corner-left.png",
+        "tiles/wall-side-brick-mid-left.png",
+        "tiles/wall-side-brick-bottom-left.png",
+        "tiles/wall-face-brick-top-corner-right.png",
+        "tiles/wall-face-brick-mid-corner-right.png",
+        "tiles/wall-face-brick-bottom-corner-right.png",
+        "tiles/wall-side-brick-mid-right.png",
+        "tiles/wall-side-brick-bottom-right.png"
+      ]
+    },
+    {
+      "id": "wall-side-wainscot",
+      "name": "wall-side-wainscot",
+      "image": "tilesets/wall-side-wainscot.png",
+      "json": "tilesets/wall-side-wainscot.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": [
+        "tiles/wall-face-wainscot-top-corner-left.png",
+        "tiles/wall-face-wainscot-mid-corner-left.png",
+        "tiles/wall-face-wainscot-bottom-corner-left.png",
+        "tiles/wall-side-wainscot-mid-left.png",
+        "tiles/wall-side-wainscot-bottom-left.png",
+        "tiles/wall-face-wainscot-top-corner-right.png",
+        "tiles/wall-face-wainscot-mid-corner-right.png",
+        "tiles/wall-face-wainscot-bottom-corner-right.png",
+        "tiles/wall-side-wainscot-mid-right.png",
+        "tiles/wall-side-wainscot-bottom-right.png"
+      ]
+    },
+    {
+      "id": "wall-side-wallpaper",
+      "name": "wall-side-wallpaper",
+      "image": "tilesets/wall-side-wallpaper.png",
+      "json": "tilesets/wall-side-wallpaper.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": [
+        "tiles/wall-face-wallpaper-top-corner-left.png",
+        "tiles/wall-face-wallpaper-mid-corner-left.png",
+        "tiles/wall-face-wallpaper-bottom-corner-left.png",
+        "tiles/wall-side-wallpaper-mid-left.png",
+        "tiles/wall-side-wallpaper-bottom-left.png",
+        "tiles/wall-face-wallpaper-top-corner-right.png",
+        "tiles/wall-face-wallpaper-mid-corner-right.png",
+        "tiles/wall-face-wallpaper-bottom-corner-right.png",
+        "tiles/wall-side-wallpaper-mid-right.png",
+        "tiles/wall-side-wallpaper-bottom-right.png"
+      ]
+    },
+    {
+      "id": "floor-shadow-angled-right",
+      "name": "floor-shadow-angled-right",
+      "image": "tilesets/floor-shadow-angled-right.png",
+      "json": "tilesets/floor-shadow-angled-right.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": [
+        "tiles/shadow-right-angled.png",
+        "tiles/shadow-top-right-angled.png"
+      ]
+    },
+    {
+      "id": "floor-edges-carpet",
+      "name": "floor-edges-carpet",
+      "image": "tilesets/floor-edges-carpet.png",
+      "json": "tilesets/floor-edges-carpet.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": []
+    },
+    {
+      "id": "floor-edges-herringbone",
+      "name": "floor-edges-herringbone",
+      "image": "tilesets/floor-edges-herringbone.png",
+      "json": "tilesets/floor-edges-herringbone.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": []
+    },
+    {
+      "id": "floor-shadow-shapes",
+      "name": "floor-shadow-shapes",
+      "image": "tilesets/floor-shadow-shapes.png",
+      "json": "tilesets/floor-shadow-shapes.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": []
+    },
+    {
+      "id": "tiled-background",
+      "name": "tiled-background",
+      "image": "tilesets/tiled-background.png",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": []
+    },
+    {
+      "id": "tiled-edge-floor-carpet",
+      "name": "tiled-edge-floor-carpet",
+      "image": "tilesets/tiled-edge-floor-carpet.png",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": []
+    },
+    {
+      "id": "tiled-edge-floor-herringbone",
+      "name": "tiled-edge-floor-herringbone",
+      "image": "tilesets/tiled-edge-floor-herringbone.png",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": []
+    },
+    {
+      "id": "tiled-opening",
+      "name": "tiled-opening",
+      "image": "tilesets/tiled-opening.png",
+      "tileWidth": 1,
+      "tileHeight": 1,
+      "tiles": []
+    },
+    {
+      "id": "wall-cap-shapes",
+      "name": "wall-cap-shapes",
+      "image": "tilesets/wall-cap-shapes.png",
+      "json": "tilesets/wall-cap-shapes.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": []
+    },
+    {
+      "id": "wall-shapes-brick",
+      "name": "wall-shapes-brick",
+      "image": "tilesets/wall-shapes-brick.png",
+      "json": "tilesets/wall-shapes-brick.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": []
+    },
+    {
+      "id": "wall-shapes-wainscot",
+      "name": "wall-shapes-wainscot",
+      "image": "tilesets/wall-shapes-wainscot.png",
+      "json": "tilesets/wall-shapes-wainscot.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": []
+    },
+    {
+      "id": "wall-shapes-wallpaper",
+      "name": "wall-shapes-wallpaper",
+      "image": "tilesets/wall-shapes-wallpaper.png",
+      "json": "tilesets/wall-shapes-wallpaper.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": []
+    },
+    {
+      "id": "wall-shapes",
+      "name": "wall-shapes",
+      "image": "tilesets/wall-shapes.png",
+      "json": "tilesets/wall-shapes.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "tiles": []
+    }
+  ],
+  "lights": [
+    {
+      "id": "aquarium-glow",
+      "file": "lights/aquarium-glow.png",
+      "width": 44,
+      "height": 28
+    },
+    {
+      "id": "aquarium-glow-night",
+      "file": "lights/aquarium-glow-night.png",
+      "width": 52,
+      "height": 34
+    },
+    {
+      "id": "arc-lamp-glow",
+      "file": "lights/arc-lamp-glow.png",
+      "width": 30,
+      "height": 30
+    },
+    {
+      "id": "arc-lamp-glow-night",
+      "file": "lights/arc-lamp-glow-night.png",
+      "width": 38,
+      "height": 38
+    },
+    {
+      "id": "candles-glow",
+      "file": "lights/candles-glow.png",
+      "width": 24,
+      "height": 18
+    },
+    {
+      "id": "candles-glow-night",
+      "file": "lights/candles-glow-night.png",
+      "width": 30,
+      "height": 24
+    },
+    {
+      "id": "fireplace-glow",
+      "file": "lights/fireplace-glow.png",
+      "width": 44,
+      "height": 30
+    },
+    {
+      "id": "fireplace-glow-night",
+      "file": "lights/fireplace-glow-night.png",
+      "width": 54,
+      "height": 38
+    },
+    {
+      "id": "flat-tv-glow",
+      "file": "lights/flat-tv-glow.png",
+      "width": 40,
+      "height": 28
+    },
+    {
+      "id": "flat-tv-glow-night",
+      "file": "lights/flat-tv-glow-night.png",
+      "width": 48,
+      "height": 34
+    },
+    {
+      "id": "floor-lamp-glow",
+      "file": "lights/floor-lamp-glow.png",
+      "width": 30,
+      "height": 30
+    },
+    {
+      "id": "floor-lamp-glow-night",
+      "file": "lights/floor-lamp-glow-night.png",
+      "width": 38,
+      "height": 38
+    },
+    {
+      "id": "lava-lamp-glow",
+      "file": "lights/lava-lamp-glow.png",
+      "width": 20,
+      "height": 20
+    },
+    {
+      "id": "lava-lamp-glow-night",
+      "file": "lights/lava-lamp-glow-night.png",
+      "width": 26,
+      "height": 26
+    },
+    {
+      "id": "pendant-lamp-glow",
+      "file": "lights/pendant-lamp-glow.png",
+      "width": 30,
+      "height": 30
+    },
+    {
+      "id": "pendant-lamp-glow-night",
+      "file": "lights/pendant-lamp-glow-night.png",
+      "width": 38,
+      "height": 38
+    },
+    {
+      "id": "string-lights-glow",
+      "file": "lights/string-lights-glow.png",
+      "width": 45,
+      "height": 11
+    },
+    {
+      "id": "string-lights-glow-night",
+      "file": "lights/string-lights-glow-night.png",
+      "width": 47,
+      "height": 13
+    },
+    {
+      "id": "table-lamp-glow",
+      "file": "lights/table-lamp-glow.png",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "id": "table-lamp-glow-night",
+      "file": "lights/table-lamp-glow-night.png",
+      "width": 34,
+      "height": 34
+    },
+    {
+      "id": "wall-sconce-glow",
+      "file": "lights/wall-sconce-glow.png",
+      "width": 26,
+      "height": 26
+    },
+    {
+      "id": "wall-sconce-glow-night",
+      "file": "lights/wall-sconce-glow-night.png",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "id": "wall-tv-glow",
+      "file": "lights/wall-tv-glow.png",
+      "width": 50,
+      "height": 32
+    },
+    {
+      "id": "wall-tv-glow-night",
+      "file": "lights/wall-tv-glow-night.png",
+      "width": 58,
+      "height": 38
+    },
+    {
+      "id": "window-moonlight",
+      "file": "lights/window-moonlight.png",
+      "width": 18,
+      "height": 20
+    }
+  ],
+  "animations": [
+    {
+      "id": "aquarium-on-swim",
+      "base": "aquarium-on",
+      "name": "swim",
+      "frameCount": 8,
+      "delay": 180,
+      "loop": true,
+      "width": 32,
+      "height": 33,
+      "folder": "palette-<n>/<day|night>/animations/"
+    },
+    {
+      "id": "candles-glow-flicker",
+      "base": "candles-glow",
+      "name": "flicker",
+      "frameCount": 8,
+      "delay": 120,
+      "loop": true,
+      "width": 24,
+      "height": 18,
+      "folder": "lights/animations/"
+    },
+    {
+      "id": "candles-glow-night-flicker",
+      "base": "candles-glow-night",
+      "name": "flicker",
+      "frameCount": 8,
+      "delay": 120,
+      "loop": true,
+      "width": 30,
+      "height": 24,
+      "folder": "lights/animations/"
+    },
+    {
+      "id": "candles-on-flicker",
+      "base": "candles-on",
+      "name": "flicker",
+      "frameCount": 8,
+      "delay": 120,
+      "loop": true,
+      "width": 15,
+      "height": 14,
+      "folder": "palette-<n>/<day|night>/animations/"
+    },
+    {
+      "id": "door-swing",
+      "base": "door",
+      "name": "swing",
+      "frameCount": 5,
+      "delay": 90,
+      "loop": true,
+      "width": 32,
+      "height": 64,
+      "folder": "palette-<n>/<day|night>/animations/"
+    },
+    {
+      "id": "fireplace-fire",
+      "base": "fireplace",
+      "name": "fire",
+      "frameCount": 8,
+      "delay": 120,
+      "loop": true,
+      "width": 34,
+      "height": 32,
+      "folder": "palette-<n>/<day|night>/animations/"
+    },
+    {
+      "id": "fireplace-glow-fire",
+      "base": "fireplace-glow",
+      "name": "fire",
+      "frameCount": 8,
+      "delay": 120,
+      "loop": true,
+      "width": 44,
+      "height": 30,
+      "folder": "lights/animations/"
+    },
+    {
+      "id": "fireplace-glow-night-fire",
+      "base": "fireplace-glow-night",
+      "name": "fire",
+      "frameCount": 8,
+      "delay": 120,
+      "loop": true,
+      "width": 54,
+      "height": 38,
+      "folder": "lights/animations/"
+    },
+    {
+      "id": "flat-tv-on-weather",
+      "base": "flat-tv-on",
+      "name": "weather",
+      "frameCount": 22,
+      "delay": 140,
+      "loop": true,
+      "width": 28,
+      "height": 19,
+      "folder": "palette-<n>/<day|night>/animations/"
+    },
+    {
+      "id": "floor-fan-spin",
+      "base": "floor-fan",
+      "name": "spin",
+      "frameCount": 4,
+      "delay": 60,
+      "loop": true,
+      "width": 20,
+      "height": 37,
+      "folder": "palette-<n>/<day|night>/animations/"
+    },
+    {
+      "id": "hanging-plant-sway",
+      "base": "hanging-plant",
+      "name": "sway",
+      "frameCount": 8,
+      "delay": 200,
+      "loop": true,
+      "width": 16,
+      "height": 28,
+      "folder": "palette-<n>/<day|night>/animations/"
+    },
+    {
+      "id": "lava-lamp-on-flow",
+      "base": "lava-lamp-on",
+      "name": "flow",
+      "frameCount": 10,
+      "delay": 220,
+      "loop": true,
+      "width": 10,
+      "height": 19,
+      "folder": "palette-<n>/<day|night>/animations/"
+    },
+    {
+      "id": "pendulum-clock-swing",
+      "base": "pendulum-clock",
+      "name": "swing",
+      "frameCount": 8,
+      "delay": 150,
+      "loop": true,
+      "width": 14,
+      "height": 26,
+      "folder": "palette-<n>/<day|night>/animations/"
+    },
+    {
+      "id": "steaming-mug-steam",
+      "base": "steaming-mug",
+      "name": "steam",
+      "frameCount": 4,
+      "delay": 200,
+      "loop": true,
+      "width": 8,
+      "height": 11,
+      "folder": "palette-<n>/<day|night>/animations/"
+    },
+    {
+      "id": "string-lights-glow-night-twinkle",
+      "base": "string-lights-glow-night",
+      "name": "twinkle",
+      "frameCount": 8,
+      "delay": 200,
+      "loop": true,
+      "width": 47,
+      "height": 13,
+      "folder": "lights/animations/"
+    },
+    {
+      "id": "string-lights-glow-twinkle",
+      "base": "string-lights-glow",
+      "name": "twinkle",
+      "frameCount": 8,
+      "delay": 200,
+      "loop": true,
+      "width": 45,
+      "height": 11,
+      "folder": "lights/animations/"
+    },
+    {
+      "id": "string-lights-on-twinkle",
+      "base": "string-lights-on",
+      "name": "twinkle",
+      "frameCount": 8,
+      "delay": 200,
+      "loop": true,
+      "width": 45,
+      "height": 11,
+      "folder": "palette-<n>/<day|night>/animations/"
+    },
+    {
+      "id": "table-clock-tick",
+      "base": "table-clock",
+      "name": "tick",
+      "frameCount": 4,
+      "delay": 500,
+      "loop": true,
+      "width": 10,
+      "height": 12,
+      "folder": "palette-<n>/<day|night>/animations/"
+    },
+    {
+      "id": "turntable-spin",
+      "base": "turntable",
+      "name": "spin",
+      "frameCount": 4,
+      "delay": 120,
+      "loop": true,
+      "width": 18,
+      "height": 12,
+      "folder": "palette-<n>/<day|night>/animations/"
+    },
+    {
+      "id": "wall-clock-tick",
+      "base": "wall-clock",
+      "name": "tick",
+      "frameCount": 8,
+      "delay": 250,
+      "loop": true,
+      "width": 16,
+      "height": 16,
+      "folder": "palette-<n>/<day|night>/animations/"
+    },
+    {
+      "id": "wall-tv-on-weather",
+      "base": "wall-tv-on",
+      "name": "weather",
+      "frameCount": 29,
+      "delay": 140,
+      "loop": true,
+      "width": 36,
+      "height": 22,
+      "folder": "palette-<n>/<day|night>/animations/"
+    },
+    {
+      "id": "window-curtains-night-stars-twinkle",
+      "base": "window-curtains-night-stars",
+      "name": "twinkle",
+      "frameCount": 8,
+      "delay": 180,
+      "loop": true,
+      "width": 34,
+      "height": 32,
+      "folder": "palette-<n>/<day|night>/animations/"
+    },
+    {
+      "id": "window-night-stars-twinkle",
+      "base": "window-night-stars",
+      "name": "twinkle",
+      "frameCount": 8,
+      "delay": 180,
+      "loop": true,
+      "width": 26,
+      "height": 27,
+      "folder": "palette-<n>/<day|night>/animations/"
+    }
+  ]
+}

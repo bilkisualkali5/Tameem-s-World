@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" orientation="orthogonal" renderorder="right-down" width="15" height="9" tilewidth="16" tileheight="16" backgroundcolor="#20202a" nextlayerid="9" nextobjectid="40">
+<tileset firstgid="1" source="../palette-2/day/tilesets/edges-floor-herringbone.tsx"/>
+<tileset firstgid="4" source="../palette-2/day/tilesets/floor-herringbone.tsx"/>
+<tileset firstgid="5" source="../palette-2/day/tilesets/floor-shadow-angled.tsx"/>
+<tileset firstgid="7" source="../palette-2/day/tilesets/floor-shadow-angled-right.tsx"/>
+<tileset firstgid="9" source="../palette-2/day/tilesets/floor-shadow.tsx"/>
+<tileset firstgid="12" source="../palette-2/day/tilesets/wall-face-wallpaper.tsx"/>
+<tileset firstgid="21" source="../palette-2/day/tilesets/wall-side-wallpaper.tsx"/>
+<tileset firstgid="31" source="../palette-2/day/tilesets/wall-cap.tsx"/>
+<tileset firstgid="46" source="../palette-2/day/tilesets/furniture.tsx"/>
+<tileset firstgid="502" source="../palette-2/day/tilesets/shadows.tsx"/>
+<layer id="1" name="Background" width="15" height="9">
+<data encoding="csv">
+3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+</data>
+</layer>
+<layer id="2" name="Floor" width="15" height="9">
+<data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,4,4,4,4,4,4,4,4,4,4,4,4,4,0,
+0,4,4,4,4,4,4,4,4,4,4,4,4,4,0,
+0,4,4,4,4,4,4,4,4,4,4,4,4,4,0,
+0,4,4,4,4,4,4,4,4,4,4,4,4,4,0,
+0,1,1,1,1,1,1,1,1,1,1,1,1,1,0
+</data>
+</layer>
+<layer id="3" name="Floor shadows" width="15" height="9">
+<data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,6,9,9,9,9,9,9,9,9,9,9,9,8,0,
+0,5,0,0,0,0,0,0,0,0,0,0,0,7,0,
+0,5,0,0,0,0,0,0,0,0,0,0,0,7,0,
+0,5,0,0,0,0,0,0,0,0,0,0,0,7,0,
+0,5,0,0,0,0,0,0,0,0,0,0,0,7,0
+</data>
+</layer>
+<layer id="4" name="Walls" width="15" height="9">
+<data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+21,13,13,13,13,13,13,13,13,13,13,13,13,13,26,
+22,16,16,16,16,16,16,16,16,16,16,16,16,16,27,
+23,19,19,19,19,19,19,19,19,19,19,19,19,19,28,
+24,0,0,0,0,0,0,0,0,0,0,0,0,0,29,
+24,0,0,0,0,0,0,0,0,0,0,0,0,0,29,
+24,0,0,0,0,0,0,0,0,0,0,0,0,0,29,
+24,0,0,0,0,0,0,0,0,0,0,0,0,0,29,
+25,0,0,0,0,0,0,0,0,0,0,0,0,0,30
+</data>
+</layer>
+<layer id="5" name="Door" width="15" height="9">
+<data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+</layer>
+<objectgroup id="6" name="Shadows" draworder="index">
+<object id="29" name="shadow-16x6" gid="504" x="87" y="70" width="16" height="6"/>
+<object id="30" name="shadow-48x12" gid="509" x="95" y="69" width="48" height="12"/>
+<object id="31" name="shadow-16x6" gid="504" x="137" y="70" width="16" height="6"/>
+<object id="32" name="shadow-20x8" gid="505" x="151" y="72" width="20" height="8"/>
+<object id="33" name="shadow-32x10" gid="507" x="186" y="69" width="32" height="10"/>
+<object id="34" name="shadow-32x10" gid="507" x="16" y="85" width="32" height="10"/>
+<object id="35" name="shadow-40x10" gid="508" x="100" y="98" width="40" height="10"/>
+<object id="36" name="shadow-32x10" gid="507" x="53" y="104" width="32" height="10"/>
+<object id="37" name="shadow-20x8" gid="505" x="200" y="117" width="20" height="8"/>
+<object id="38" name="shadow-48x12" gid="509" x="95" y="124" width="48" height="12"/>
+<object id="39" name="shadow-20x8" gid="505" x="150" y="126" width="20" height="8"/>
+</objectgroup>
+<objectgroup id="7" name="Furniture" draworder="index">
+<object id="1" name="rug" gid="237" x="99" y="88" width="42" height="16"/>
+<object id="2" name="string-lights" gid="273" x="62" y="18" width="45" height="11"/>
+<object id="3" name="air-conditioner" gid="46" x="186" y="20" width="32" height="13"/>
+<object id="4" name="wall-tv-on" gid="333" x="101" y="24" width="36" height="22"/>
+<object id="5" name="window-curtains" gid="335" x="20" y="22" width="34" height="32"/>
+<object id="6" name="poster" gid="205" x="72" y="30" width="18" height="24"/>
+<object id="7" name="bookshelf-wall" gid="79" x="148" y="30" width="32" height="24"/>
+<object id="8" name="light-switch" gid="170" x="58" y="44" width="7" height="11"/>
+<object id="9" name="game-disc-case" gid="156" x="211" y="48" width="9" height="11"/>
+<object id="10" name="wall-outlet" gid="323" x="172" y="54" width="7" height="11"/>
+<object id="11" name="speaker" gid="265" x="90" y="58" width="10" height="15"/>
+<object id="12" name="speaker" gid="265" x="140" y="58" width="10" height="15"/>
+<object id="13" name="low-bookcase" gid="176" x="188" y="56" width="28" height="18"/>
+<object id="14" name="game-console" gid="150" x="192" y="50" width="17" height="9"/>
+<object id="15" name="tv-stand" gid="306" x="100" y="58" width="38" height="17"/>
+<object id="16" name="soundbar" gid="262" x="105" y="57" width="28" height="7"/>
+<object id="17" name="subwoofer" gid="275" x="154" y="59" width="14" height="17"/>
+<object id="18" name="cat-tree" gid="85" x="20" y="48" width="24" height="42"/>
+<object id="19" name="coffee-table" gid="90" x="104" y="88" width="32" height="15"/>
+<object id="20" name="snack-bowl" gid="257" x="110" y="82" width="14" height="11"/>
+<object id="21" name="remote" gid="224" x="128" y="84" width="7" height="12"/>
+<object id="22" name="floor-cushions" gid="135" x="58" y="94" width="22" height="15"/>
+<object id="23" name="game-controller" gid="153" x="84" y="104" width="13" height="8"/>
+<object id="24" name="floor-fan" gid="136" x="200" y="84" width="20" height="37"/>
+<object id="25" name="headphones" gid="161" x="70" y="110" width="13" height="12"/>
+<object id="26" name="sofa-back" gid="259" x="96" y="106" width="46" height="24"/>
+<object id="27" name="side-table" gid="245" x="152" y="110" width="16" height="20"/>
+<object id="28" name="lava-lamp" gid="168" x="155" y="99" width="10" height="19"/>
+</objectgroup>
+<layer id="8" name="Wall caps" width="15" height="9">
+<data encoding="csv">
+33,31,31,31,31,31,31,31,31,31,31,31,31,31,34,
+32,0,0,0,0,0,0,0,0,0,0,0,0,0,32,
+32,0,0,0,0,0,0,0,0,0,0,0,0,0,32,
+32,0,0,0,0,0,0,0,0,0,0,0,0,0,32,
+32,0,0,0,0,0,0,0,0,0,0,0,0,0,32,
+32,0,0,0,0,0,0,0,0,0,0,0,0,0,32,
+32,0,0,0,0,0,0,0,0,0,0,0,0,0,32,
+32,0,0,0,0,0,0,0,0,0,0,0,0,0,32,
+35,31,31,31,31,31,31,31,31,31,31,31,31,31,36
+</data>
+</layer>
+</map>

@@ -1,0 +1,106 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "wall-face-wainscot",
+  "image": "wall-face-wainscot.png",
+  "imagewidth": 48,
+  "imageheight": 48,
+  "tilewidth": 16,
+  "tileheight": 16,
+  "columns": 3,
+  "tilecount": 9,
+  "margin": 0,
+  "spacing": 0,
+  "tiles": [
+    {
+      "id": 0,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "wall-face-wainscot-top-left"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "wall-face-wainscot-top"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "wall-face-wainscot-top-right"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "wall-face-wainscot-left"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "wall-face-wainscot-mid"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "wall-face-wainscot-right"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "wall-face-wainscot-bottom-left"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "wall-face-wainscot-bottom"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "wall-face-wainscot-bottom-right"
+        }
+      ]
+    }
+  ]
+}

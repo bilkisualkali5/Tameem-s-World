@@ -1,0 +1,12 @@
+[*living-en-l-palette-1.tmx]
+automapping/palette-1-day-floor-herringbone-wall.tmx
+[*living-en-l-palette-1-night.tmx]
+automapping/palette-1-night-floor-herringbone-wall.tmx
+[*living-en-l-palette-2.tmx]
+automapping/palette-2-day-floor-carpet-wall-brick.tmx
+[*living-en-l-palette-2-night.tmx]
+automapping/palette-2-night-floor-carpet-wall-brick.tmx
+[*living-en-l-palette-3.tmx]
+automapping/palette-3-day-floor-herringbone-wall-wainscot.tmx
+[*living-en-l-palette-3-night.tmx]
+automapping/palette-3-night-floor-herringbone-wall-wainscot.tmx

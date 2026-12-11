@@ -1,0 +1,6235 @@
+{
+  "frames": {
+    "air-conditioner.png": {
+      "frame": {
+        "x": 1,
+        "y": 562,
+        "w": 32,
+        "h": 13
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 13
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 13
+      }
+    },
+    "air-conditioner-side.png": {
+      "frame": {
+        "x": 218,
+        "y": 331,
+        "w": 8,
+        "h": 26
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 26
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 26
+      }
+    },
+    "air-conditioner-side-flip.png": {
+      "frame": {
+        "x": 227,
+        "y": 331,
+        "w": 8,
+        "h": 26
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 26
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 26
+      }
+    },
+    "aquarium.png": {
+      "frame": {
+        "x": 121,
+        "y": 197,
+        "w": 32,
+        "h": 33
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 33
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 33
+      }
+    },
+    "aquarium-on.png": {
+      "frame": {
+        "x": 154,
+        "y": 197,
+        "w": 32,
+        "h": 33
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 33
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 33
+      }
+    },
+    "aquarium-side.png": {
+      "frame": {
+        "x": 93,
+        "y": 66,
+        "w": 12,
+        "h": 44
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 44
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 44
+      }
+    },
+    "aquarium-side-flip.png": {
+      "frame": {
+        "x": 106,
+        "y": 66,
+        "w": 12,
+        "h": 44
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 44
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 44
+      }
+    },
+    "arc-lamp.png": {
+      "frame": {
+        "x": 142,
+        "y": 66,
+        "w": 30,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 42
+      }
+    },
+    "arc-lamp-on.png": {
+      "frame": {
+        "x": 173,
+        "y": 66,
+        "w": 30,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 42
+      }
+    },
+    "arc-lamp-side.png": {
+      "frame": {
+        "x": 229,
+        "y": 66,
+        "w": 13,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 42
+      }
+    },
+    "arc-lamp-side-flip.png": {
+      "frame": {
+        "x": 1,
+        "y": 115,
+        "w": 13,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 42
+      }
+    },
+    "arc-lamp-side-on.png": {
+      "frame": {
+        "x": 15,
+        "y": 115,
+        "w": 13,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 42
+      }
+    },
+    "armchair.png": {
+      "frame": {
+        "x": 138,
+        "y": 300,
+        "w": 24,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 28
+      }
+    },
+    "armchair-back.png": {
+      "frame": {
+        "x": 163,
+        "y": 300,
+        "w": 24,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 28
+      }
+    },
+    "armchair-side.png": {
+      "frame": {
+        "x": 61,
+        "y": 197,
+        "w": 18,
+        "h": 35
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 35
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 35
+      }
+    },
+    "armchair-side-flip.png": {
+      "frame": {
+        "x": 80,
+        "y": 197,
+        "w": 18,
+        "h": 35
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 35
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 35
+      }
+    },
+    "bar-cart.png": {
+      "frame": {
+        "x": 129,
+        "y": 385,
+        "w": 26,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 24
+      }
+    },
+    "bar-cart-side.png": {
+      "frame": {
+        "x": 95,
+        "y": 267,
+        "w": 14,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 32
+      }
+    },
+    "bar-cart-side-flip.png": {
+      "frame": {
+        "x": 110,
+        "y": 267,
+        "w": 14,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 32
+      }
+    },
+    "beanbag.png": {
+      "frame": {
+        "x": 97,
+        "y": 434,
+        "w": 22,
+        "h": 20
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 22,
+        "h": 20
+      },
+      "sourceSize": {
+        "w": 22,
+        "h": 20
+      }
+    },
+    "bird-cage.png": {
+      "frame": {
+        "x": 230,
+        "y": 158,
+        "w": 18,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 36
+      }
+    },
+    "blanket-basket.png": {
+      "frame": {
+        "x": 146,
+        "y": 457,
+        "w": 18,
+        "h": 19
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 19
+      }
+    },
+    "blanket-basket-side.png": {
+      "frame": {
+        "x": 165,
+        "y": 457,
+        "w": 15,
+        "h": 19
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 15,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 15,
+        "h": 19
+      }
+    },
+    "blanket-basket-side-flip.png": {
+      "frame": {
+        "x": 181,
+        "y": 457,
+        "w": 15,
+        "h": 19
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 15,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 15,
+        "h": 19
+      }
+    },
+    "board-game.png": {
+      "frame": {
+        "x": 132,
+        "y": 576,
+        "w": 18,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 12
+      }
+    },
+    "board-game-side.png": {
+      "frame": {
+        "x": 53,
+        "y": 562,
+        "w": 16,
+        "h": 13
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 13
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 13
+      }
+    },
+    "board-game-side-flip.png": {
+      "frame": {
+        "x": 70,
+        "y": 562,
+        "w": 16,
+        "h": 13
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 13
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 13
+      }
+    },
+    "bonsai.png": {
+      "frame": {
+        "x": 24,
+        "y": 547,
+        "w": 16,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 14
+      }
+    },
+    "bonsai-side.png": {
+      "frame": {
+        "x": 132,
+        "y": 547,
+        "w": 12,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 14
+      }
+    },
+    "bonsai-side-flip.png": {
+      "frame": {
+        "x": 145,
+        "y": 547,
+        "w": 12,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 14
+      }
+    },
+    "book-pile.png": {
+      "frame": {
+        "x": 87,
+        "y": 562,
+        "w": 16,
+        "h": 13
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 13
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 13
+      }
+    },
+    "book-pile-side.png": {
+      "frame": {
+        "x": 104,
+        "y": 547,
+        "w": 13,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 14
+      }
+    },
+    "book-pile-side-flip.png": {
+      "frame": {
+        "x": 118,
+        "y": 547,
+        "w": 13,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 14
+      }
+    },
+    "bookshelf-wall.png": {
+      "frame": {
+        "x": 1,
+        "y": 385,
+        "w": 32,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 24
+      }
+    },
+    "bookshelf-wall-empty.png": {
+      "frame": {
+        "x": 34,
+        "y": 385,
+        "w": 32,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 24
+      }
+    },
+    "bookshelf-wall-side.png": {
+      "frame": {
+        "x": 109,
+        "y": 158,
+        "w": 11,
+        "h": 37
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 37
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 37
+      }
+    },
+    "bookshelf-wall-side-flip.png": {
+      "frame": {
+        "x": 121,
+        "y": 158,
+        "w": 11,
+        "h": 37
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 37
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 37
+      }
+    },
+    "candles.png": {
+      "frame": {
+        "x": 187,
+        "y": 576,
+        "w": 15,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 15,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 15,
+        "h": 12
+      }
+    },
+    "candles-on.png": {
+      "frame": {
+        "x": 58,
+        "y": 547,
+        "w": 15,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 15,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 15,
+        "h": 14
+      }
+    },
+    "cat-tree.png": {
+      "frame": {
+        "x": 204,
+        "y": 66,
+        "w": 24,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 42
+      }
+    },
+    "cat-tree-side.png": {
+      "frame": {
+        "x": 189,
+        "y": 1,
+        "w": 12,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 48
+      }
+    },
+    "cat-tree-side-flip.png": {
+      "frame": {
+        "x": 202,
+        "y": 1,
+        "w": 12,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 48
+      }
+    },
+    "coasters.png": {
+      "frame": {
+        "x": 96,
+        "y": 625,
+        "w": 11,
+        "h": 8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 8
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 8
+      }
+    },
+    "coat-rack.png": {
+      "frame": {
+        "x": 20,
+        "y": 158,
+        "w": 16,
+        "h": 38
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 38
+      }
+    },
+    "coffee-table.png": {
+      "frame": {
+        "x": 116,
+        "y": 514,
+        "w": 32,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 15
+      }
+    },
+    "coffee-table-side.png": {
+      "frame": {
+        "x": 221,
+        "y": 385,
+        "w": 16,
+        "h": 23
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 23
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 23
+      }
+    },
+    "coffee-table-side-flip.png": {
+      "frame": {
+        "x": 238,
+        "y": 385,
+        "w": 16,
+        "h": 23
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 23
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 23
+      }
+    },
+    "console-table.png": {
+      "frame": {
+        "x": 1,
+        "y": 434,
+        "w": 34,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 22
+      }
+    },
+    "console-table-drawer-open.png": {
+      "frame": {
+        "x": 36,
+        "y": 434,
+        "w": 34,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 22
+      }
+    },
+    "console-table-side.png": {
+      "frame": {
+        "x": 99,
+        "y": 197,
+        "w": 10,
+        "h": 35
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 35
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 35
+      }
+    },
+    "console-table-side-flip.png": {
+      "frame": {
+        "x": 110,
+        "y": 197,
+        "w": 10,
+        "h": 35
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 35
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 35
+      }
+    },
+    "corner-shelf.png": {
+      "frame": {
+        "x": 1,
+        "y": 300,
+        "w": 18,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 30
+      }
+    },
+    "display-cabinet.png": {
+      "frame": {
+        "x": 190,
+        "y": 115,
+        "w": 22,
+        "h": 38
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 22,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 22,
+        "h": 38
+      }
+    },
+    "display-cabinet-door-open.png": {
+      "frame": {
+        "x": 163,
+        "y": 115,
+        "w": 26,
+        "h": 38
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 38
+      }
+    },
+    "display-cabinet-empty.png": {
+      "frame": {
+        "x": 213,
+        "y": 115,
+        "w": 22,
+        "h": 38
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 22,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 22,
+        "h": 38
+      }
+    },
+    "display-cabinet-side.png": {
+      "frame": {
+        "x": 67,
+        "y": 66,
+        "w": 12,
+        "h": 46
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 46
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 46
+      }
+    },
+    "display-cabinet-side-flip.png": {
+      "frame": {
+        "x": 80,
+        "y": 66,
+        "w": 12,
+        "h": 46
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 46
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 46
+      }
+    },
+    "door.png": {
+      "frame": {
+        "x": 119,
+        "y": 66,
+        "w": 22,
+        "h": 43
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 22,
+        "h": 43
+      },
+      "sourceSize": {
+        "w": 22,
+        "h": 43
+      }
+    },
+    "door-frame.png": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      }
+    },
+    "door-open.png": {
+      "frame": {
+        "x": 166,
+        "y": 1,
+        "w": 22,
+        "h": 59
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 22,
+        "h": 59
+      },
+      "sourceSize": {
+        "w": 22,
+        "h": 59
+      }
+    },
+    "door-open-side.png": {
+      "frame": {
+        "x": 34,
+        "y": 1,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      }
+    },
+    "door-open-side-flip.png": {
+      "frame": {
+        "x": 67,
+        "y": 1,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      }
+    },
+    "door-side.png": {
+      "frame": {
+        "x": 100,
+        "y": 1,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      }
+    },
+    "door-side-flip.png": {
+      "frame": {
+        "x": 133,
+        "y": 1,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      }
+    },
+    "figurine.png": {
+      "frame": {
+        "x": 180,
+        "y": 602,
+        "w": 8,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 11
+      }
+    },
+    "figurine-side.png": {
+      "frame": {
+        "x": 150,
+        "y": 602,
+        "w": 9,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 9,
+        "h": 11
+      }
+    },
+    "figurine-side-flip.png": {
+      "frame": {
+        "x": 160,
+        "y": 602,
+        "w": 9,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 9,
+        "h": 11
+      }
+    },
+    "fireplace.png": {
+      "frame": {
+        "x": 1,
+        "y": 234,
+        "w": 34,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 32
+      }
+    },
+    "fireplace-off.png": {
+      "frame": {
+        "x": 36,
+        "y": 234,
+        "w": 34,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 32
+      }
+    },
+    "fireplace-screen.png": {
+      "frame": {
+        "x": 116,
+        "y": 496,
+        "w": 30,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 16
+      }
+    },
+    "fireplace-screen-side.png": {
+      "frame": {
+        "x": 96,
+        "y": 514,
+        "w": 9,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 9,
+        "h": 16
+      }
+    },
+    "fireplace-screen-side-flip.png": {
+      "frame": {
+        "x": 106,
+        "y": 514,
+        "w": 9,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 9,
+        "h": 16
+      }
+    },
+    "fireplace-side.png": {
+      "frame": {
+        "x": 215,
+        "y": 1,
+        "w": 11,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 48
+      }
+    },
+    "fireplace-side-flip.png": {
+      "frame": {
+        "x": 227,
+        "y": 1,
+        "w": 11,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 48
+      }
+    },
+    "fireplace-tool-set.png": {
+      "frame": {
+        "x": 1,
+        "y": 410,
+        "w": 13,
+        "h": 23
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 23
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 23
+      }
+    },
+    "firewood-basket.png": {
+      "frame": {
+        "x": 192,
+        "y": 514,
+        "w": 18,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 15
+      }
+    },
+    "firewood-basket-side.png": {
+      "frame": {
+        "x": 64,
+        "y": 531,
+        "w": 13,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 15
+      }
+    },
+    "firewood-basket-side-flip.png": {
+      "frame": {
+        "x": 78,
+        "y": 531,
+        "w": 13,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 15
+      }
+    },
+    "firewood-stack.png": {
+      "frame": {
+        "x": 172,
+        "y": 514,
+        "w": 19,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 19,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 19,
+        "h": 15
+      }
+    },
+    "firewood-stack-side.png": {
+      "frame": {
+        "x": 19,
+        "y": 531,
+        "w": 14,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 15
+      }
+    },
+    "firewood-stack-side-flip.png": {
+      "frame": {
+        "x": 34,
+        "y": 531,
+        "w": 14,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 15
+      }
+    },
+    "flat-tv.png": {
+      "frame": {
+        "x": 1,
+        "y": 457,
+        "w": 28,
+        "h": 19
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 19
+      }
+    },
+    "flat-tv-back.png": {
+      "frame": {
+        "x": 30,
+        "y": 457,
+        "w": 28,
+        "h": 19
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 19
+      }
+    },
+    "flat-tv-on.png": {
+      "frame": {
+        "x": 59,
+        "y": 457,
+        "w": 28,
+        "h": 19
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 19
+      }
+    },
+    "flat-tv-side.png": {
+      "frame": {
+        "x": 222,
+        "y": 267,
+        "w": 10,
+        "h": 31
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 31
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 31
+      }
+    },
+    "flat-tv-side-flip.png": {
+      "frame": {
+        "x": 233,
+        "y": 267,
+        "w": 10,
+        "h": 31
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 31
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 31
+      }
+    },
+    "floating-shelf.png": {
+      "frame": {
+        "x": 157,
+        "y": 625,
+        "w": 20,
+        "h": 7
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 7
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 7
+      }
+    },
+    "floating-shelf-side.png": {
+      "frame": {
+        "x": 206,
+        "y": 547,
+        "w": 6,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 6,
+        "h": 14
+      }
+    },
+    "floating-shelf-side-flip.png": {
+      "frame": {
+        "x": 213,
+        "y": 547,
+        "w": 6,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 6,
+        "h": 14
+      }
+    },
+    "floor-cushions.png": {
+      "frame": {
+        "x": 149,
+        "y": 514,
+        "w": 22,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 22,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 22,
+        "h": 15
+      }
+    },
+    "floor-fan.png": {
+      "frame": {
+        "x": 37,
+        "y": 158,
+        "w": 20,
+        "h": 37
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 37
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 37
+      }
+    },
+    "floor-fan-back.png": {
+      "frame": {
+        "x": 58,
+        "y": 158,
+        "w": 20,
+        "h": 37
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 37
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 37
+      }
+    },
+    "floor-fan-side.png": {
+      "frame": {
+        "x": 79,
+        "y": 158,
+        "w": 14,
+        "h": 37
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 37
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 37
+      }
+    },
+    "floor-fan-side-flip.png": {
+      "frame": {
+        "x": 94,
+        "y": 158,
+        "w": 14,
+        "h": 37
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 37
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 37
+      }
+    },
+    "floor-lamp.png": {
+      "frame": {
+        "x": 1,
+        "y": 197,
+        "w": 14,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 36
+      }
+    },
+    "floor-lamp-on.png": {
+      "frame": {
+        "x": 16,
+        "y": 197,
+        "w": 14,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 36
+      }
+    },
+    "floor-mat.png": {
+      "frame": {
+        "x": 47,
+        "y": 602,
+        "w": 28,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 11
+      }
+    },
+    "footstool.png": {
+      "frame": {
+        "x": 203,
+        "y": 576,
+        "w": 14,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 12
+      }
+    },
+    "footstool-side.png": {
+      "frame": {
+        "x": 184,
+        "y": 547,
+        "w": 10,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 14
+      }
+    },
+    "footstool-side-flip.png": {
+      "frame": {
+        "x": 195,
+        "y": 547,
+        "w": 10,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 14
+      }
+    },
+    "framed-botanical.png": {
+      "frame": {
+        "x": 209,
+        "y": 434,
+        "w": 14,
+        "h": 20
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 20
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 20
+      }
+    },
+    "framed-landscape.png": {
+      "frame": {
+        "x": 129,
+        "y": 477,
+        "w": 26,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 18
+      }
+    },
+    "fruit-bowl.png": {
+      "frame": {
+        "x": 113,
+        "y": 614,
+        "w": 14,
+        "h": 10
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 10
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 10
+      }
+    },
+    "gallery-frames.png": {
+      "frame": {
+        "x": 147,
+        "y": 496,
+        "w": 30,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 16
+      }
+    },
+    "game-console.png": {
+      "frame": {
+        "x": 182,
+        "y": 614,
+        "w": 17,
+        "h": 9
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 17,
+        "h": 9
+      },
+      "sourceSize": {
+        "w": 17,
+        "h": 9
+      }
+    },
+    "game-console-side.png": {
+      "frame": {
+        "x": 67,
+        "y": 589,
+        "w": 10,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 12
+      }
+    },
+    "game-console-side-flip.png": {
+      "frame": {
+        "x": 78,
+        "y": 589,
+        "w": 10,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 12
+      }
+    },
+    "game-controller.png": {
+      "frame": {
+        "x": 82,
+        "y": 625,
+        "w": 13,
+        "h": 8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 8
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 8
+      }
+    },
+    "game-controller-side.png": {
+      "frame": {
+        "x": 108,
+        "y": 625,
+        "w": 9,
+        "h": 8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 8
+      },
+      "sourceSize": {
+        "w": 9,
+        "h": 8
+      }
+    },
+    "game-controller-side-flip.png": {
+      "frame": {
+        "x": 118,
+        "y": 625,
+        "w": 9,
+        "h": 8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 8
+      },
+      "sourceSize": {
+        "w": 9,
+        "h": 8
+      }
+    },
+    "game-disc-case.png": {
+      "frame": {
+        "x": 170,
+        "y": 602,
+        "w": 9,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 9,
+        "h": 11
+      }
+    },
+    "game-disc-case-side.png": {
+      "frame": {
+        "x": 220,
+        "y": 547,
+        "w": 4,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 4,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 4,
+        "h": 14
+      }
+    },
+    "game-disc-case-side-flip.png": {
+      "frame": {
+        "x": 225,
+        "y": 547,
+        "w": 4,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 4,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 4,
+        "h": 14
+      }
+    },
+    "globe.png": {
+      "frame": {
+        "x": 1,
+        "y": 514,
+        "w": 12,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 16
+      }
+    },
+    "hanging-plant.png": {
+      "frame": {
+        "x": 188,
+        "y": 300,
+        "w": 16,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 28
+      }
+    },
+    "headphones.png": {
+      "frame": {
+        "x": 233,
+        "y": 576,
+        "w": 13,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 12
+      }
+    },
+    "headphones-side.png": {
+      "frame": {
+        "x": 111,
+        "y": 589,
+        "w": 9,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 9,
+        "h": 12
+      }
+    },
+    "headphones-side-flip.png": {
+      "frame": {
+        "x": 121,
+        "y": 589,
+        "w": 9,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 9,
+        "h": 12
+      }
+    },
+    "knitting-basket.png": {
+      "frame": {
+        "x": 41,
+        "y": 547,
+        "w": 16,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 14
+      }
+    },
+    "ladder-shelf.png": {
+      "frame": {
+        "x": 207,
+        "y": 158,
+        "w": 22,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 22,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 22,
+        "h": 36
+      }
+    },
+    "ladder-shelf-side.png": {
+      "frame": {
+        "x": 133,
+        "y": 115,
+        "w": 14,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 40
+      }
+    },
+    "ladder-shelf-side-flip.png": {
+      "frame": {
+        "x": 148,
+        "y": 115,
+        "w": 14,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 40
+      }
+    },
+    "lava-lamp.png": {
+      "frame": {
+        "x": 227,
+        "y": 457,
+        "w": 10,
+        "h": 19
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 19
+      }
+    },
+    "lava-lamp-on.png": {
+      "frame": {
+        "x": 238,
+        "y": 457,
+        "w": 10,
+        "h": 19
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 19
+      }
+    },
+    "light-switch.png": {
+      "frame": {
+        "x": 216,
+        "y": 602,
+        "w": 7,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 7,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 7,
+        "h": 11
+      }
+    },
+    "light-switch-on.png": {
+      "frame": {
+        "x": 224,
+        "y": 602,
+        "w": 7,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 7,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 7,
+        "h": 11
+      }
+    },
+    "loveseat.png": {
+      "frame": {
+        "x": 163,
+        "y": 359,
+        "w": 34,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 24
+      }
+    },
+    "loveseat-back.png": {
+      "frame": {
+        "x": 198,
+        "y": 359,
+        "w": 34,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 24
+      }
+    },
+    "loveseat-side.png": {
+      "frame": {
+        "x": 57,
+        "y": 267,
+        "w": 18,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 32
+      }
+    },
+    "loveseat-side-flip.png": {
+      "frame": {
+        "x": 76,
+        "y": 267,
+        "w": 18,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 32
+      }
+    },
+    "low-bookcase.png": {
+      "frame": {
+        "x": 71,
+        "y": 477,
+        "w": 28,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 18
+      }
+    },
+    "low-bookcase-empty.png": {
+      "frame": {
+        "x": 100,
+        "y": 477,
+        "w": 28,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 18
+      }
+    },
+    "low-bookcase-side.png": {
+      "frame": {
+        "x": 192,
+        "y": 331,
+        "w": 12,
+        "h": 26
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 26
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 26
+      }
+    },
+    "low-bookcase-side-flip.png": {
+      "frame": {
+        "x": 205,
+        "y": 331,
+        "w": 12,
+        "h": 26
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 26
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 26
+      }
+    },
+    "magazine-rack.png": {
+      "frame": {
+        "x": 49,
+        "y": 531,
+        "w": 14,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 15
+      }
+    },
+    "magazine-rack-side.png": {
+      "frame": {
+        "x": 74,
+        "y": 514,
+        "w": 10,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 16
+      }
+    },
+    "magazine-rack-side-flip.png": {
+      "frame": {
+        "x": 85,
+        "y": 514,
+        "w": 10,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 16
+      }
+    },
+    "magazine-stack.png": {
+      "frame": {
+        "x": 95,
+        "y": 602,
+        "w": 14,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 11
+      }
+    },
+    "magazine-stack-side.png": {
+      "frame": {
+        "x": 162,
+        "y": 562,
+        "w": 11,
+        "h": 13
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 13
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 13
+      }
+    },
+    "magazine-stack-side-flip.png": {
+      "frame": {
+        "x": 174,
+        "y": 562,
+        "w": 11,
+        "h": 13
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 13
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 13
+      }
+    },
+    "nesting-tables.png": {
+      "frame": {
+        "x": 88,
+        "y": 457,
+        "w": 28,
+        "h": 19
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 19
+      }
+    },
+    "nesting-tables-side.png": {
+      "frame": {
+        "x": 175,
+        "y": 385,
+        "w": 15,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 15,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 15,
+        "h": 24
+      }
+    },
+    "nesting-tables-side-flip.png": {
+      "frame": {
+        "x": 191,
+        "y": 385,
+        "w": 15,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 15,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 15,
+        "h": 24
+      }
+    },
+    "ottoman.png": {
+      "frame": {
+        "x": 1,
+        "y": 547,
+        "w": 22,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 22,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 22,
+        "h": 14
+      }
+    },
+    "ottoman-side.png": {
+      "frame": {
+        "x": 156,
+        "y": 477,
+        "w": 14,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 18
+      }
+    },
+    "ottoman-side-flip.png": {
+      "frame": {
+        "x": 171,
+        "y": 477,
+        "w": 14,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 18
+      }
+    },
+    "pendant-lamp.png": {
+      "frame": {
+        "x": 141,
+        "y": 434,
+        "w": 16,
+        "h": 20
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 20
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 20
+      }
+    },
+    "pendant-lamp-on.png": {
+      "frame": {
+        "x": 158,
+        "y": 434,
+        "w": 16,
+        "h": 20
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 20
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 20
+      }
+    },
+    "pendulum-clock.png": {
+      "frame": {
+        "x": 177,
+        "y": 331,
+        "w": 14,
+        "h": 26
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 26
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 26
+      }
+    },
+    "pendulum-clock-side.png": {
+      "frame": {
+        "x": 42,
+        "y": 300,
+        "w": 8,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 30
+      }
+    },
+    "pendulum-clock-side-flip.png": {
+      "frame": {
+        "x": 51,
+        "y": 300,
+        "w": 8,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 30
+      }
+    },
+    "photo-frame.png": {
+      "frame": {
+        "x": 89,
+        "y": 589,
+        "w": 10,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 12
+      }
+    },
+    "photo-frame-side.png": {
+      "frame": {
+        "x": 149,
+        "y": 589,
+        "w": 7,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 7,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 7,
+        "h": 12
+      }
+    },
+    "photo-frame-side-flip.png": {
+      "frame": {
+        "x": 157,
+        "y": 589,
+        "w": 7,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 7,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 7,
+        "h": 12
+      }
+    },
+    "plant-big.png": {
+      "frame": {
+        "x": 36,
+        "y": 267,
+        "w": 20,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 32
+      }
+    },
+    "plant-shelf.png": {
+      "frame": {
+        "x": 40,
+        "y": 477,
+        "w": 30,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 18
+      }
+    },
+    "plant-shelf-empty.png": {
+      "frame": {
+        "x": 151,
+        "y": 614,
+        "w": 30,
+        "h": 9
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 9
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 9
+      }
+    },
+    "plant-shelf-side.png": {
+      "frame": {
+        "x": 20,
+        "y": 300,
+        "w": 10,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 30
+      }
+    },
+    "plant-shelf-side-flip.png": {
+      "frame": {
+        "x": 31,
+        "y": 300,
+        "w": 10,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 30
+      }
+    },
+    "poster.png": {
+      "frame": {
+        "x": 156,
+        "y": 385,
+        "w": 18,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 24
+      }
+    },
+    "pouf.png": {
+      "frame": {
+        "x": 104,
+        "y": 562,
+        "w": 16,
+        "h": 13
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 13
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 13
+      }
+    },
+    "puzzle-box.png": {
+      "frame": {
+        "x": 96,
+        "y": 614,
+        "w": 16,
+        "h": 10
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 10
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 10
+      }
+    },
+    "puzzle-box-side.png": {
+      "frame": {
+        "x": 15,
+        "y": 589,
+        "w": 12,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 12
+      }
+    },
+    "puzzle-box-side-flip.png": {
+      "frame": {
+        "x": 28,
+        "y": 589,
+        "w": 12,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 12
+      }
+    },
+    "radiator.png": {
+      "frame": {
+        "x": 117,
+        "y": 457,
+        "w": 28,
+        "h": 19
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 19
+      }
+    },
+    "radiator-side.png": {
+      "frame": {
+        "x": 120,
+        "y": 300,
+        "w": 8,
+        "h": 29
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 29
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 29
+      }
+    },
+    "radiator-side-flip.png": {
+      "frame": {
+        "x": 129,
+        "y": 300,
+        "w": 8,
+        "h": 29
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 29
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 29
+      }
+    },
+    "recliner.png": {
+      "frame": {
+        "x": 1,
+        "y": 359,
+        "w": 26,
+        "h": 25
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 25
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 25
+      }
+    },
+    "recliner-back.png": {
+      "frame": {
+        "x": 28,
+        "y": 359,
+        "w": 26,
+        "h": 25
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 25
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 25
+      }
+    },
+    "recliner-side.png": {
+      "frame": {
+        "x": 82,
+        "y": 331,
+        "w": 19,
+        "h": 27
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 19,
+        "h": 27
+      },
+      "sourceSize": {
+        "w": 19,
+        "h": 27
+      }
+    },
+    "recliner-side-flip.png": {
+      "frame": {
+        "x": 102,
+        "y": 331,
+        "w": 19,
+        "h": 27
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 19,
+        "h": 27
+      },
+      "sourceSize": {
+        "w": 19,
+        "h": 27
+      }
+    },
+    "record-cabinet.png": {
+      "frame": {
+        "x": 100,
+        "y": 385,
+        "w": 28,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 24
+      }
+    },
+    "record-cabinet-door-open.png": {
+      "frame": {
+        "x": 67,
+        "y": 385,
+        "w": 32,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 24
+      }
+    },
+    "record-cabinet-side.png": {
+      "frame": {
+        "x": 60,
+        "y": 300,
+        "w": 14,
+        "h": 29
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 29
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 29
+      }
+    },
+    "record-cabinet-side-flip.png": {
+      "frame": {
+        "x": 75,
+        "y": 300,
+        "w": 14,
+        "h": 29
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 29
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 29
+      }
+    },
+    "record-stack.png": {
+      "frame": {
+        "x": 218,
+        "y": 576,
+        "w": 14,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 12
+      }
+    },
+    "record-stack-side.png": {
+      "frame": {
+        "x": 41,
+        "y": 589,
+        "w": 12,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 12
+      }
+    },
+    "record-stack-side-flip.png": {
+      "frame": {
+        "x": 54,
+        "y": 589,
+        "w": 12,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 12
+      }
+    },
+    "remote.png": {
+      "frame": {
+        "x": 165,
+        "y": 589,
+        "w": 7,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 7,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 7,
+        "h": 12
+      }
+    },
+    "remote-holder.png": {
+      "frame": {
+        "x": 149,
+        "y": 562,
+        "w": 12,
+        "h": 13
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 13
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 13
+      }
+    },
+    "remote-holder-side.png": {
+      "frame": {
+        "x": 164,
+        "y": 531,
+        "w": 8,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 15
+      }
+    },
+    "remote-holder-side-flip.png": {
+      "frame": {
+        "x": 173,
+        "y": 531,
+        "w": 8,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 15
+      }
+    },
+    "remote-side.png": {
+      "frame": {
+        "x": 195,
+        "y": 625,
+        "w": 12,
+        "h": 6
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 6
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 6
+      }
+    },
+    "remote-side-flip.png": {
+      "frame": {
+        "x": 208,
+        "y": 625,
+        "w": 12,
+        "h": 6
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 6
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 6
+      }
+    },
+    "rocking-chair.png": {
+      "frame": {
+        "x": 180,
+        "y": 267,
+        "w": 20,
+        "h": 31
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 31
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 31
+      }
+    },
+    "rocking-chair-back.png": {
+      "frame": {
+        "x": 201,
+        "y": 267,
+        "w": 20,
+        "h": 31
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 31
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 31
+      }
+    },
+    "rocking-chair-side.png": {
+      "frame": {
+        "x": 187,
+        "y": 197,
+        "w": 22,
+        "h": 33
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 22,
+        "h": 33
+      },
+      "sourceSize": {
+        "w": 22,
+        "h": 33
+      }
+    },
+    "rocking-chair-side-flip.png": {
+      "frame": {
+        "x": 210,
+        "y": 197,
+        "w": 22,
+        "h": 33
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 22,
+        "h": 33
+      },
+      "sourceSize": {
+        "w": 22,
+        "h": 33
+      }
+    },
+    "room-divider.png": {
+      "frame": {
+        "x": 133,
+        "y": 158,
+        "w": 38,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 38,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 38,
+        "h": 36
+      }
+    },
+    "room-divider-side.png": {
+      "frame": {
+        "x": 239,
+        "y": 1,
+        "w": 11,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 48
+      }
+    },
+    "room-divider-side-flip.png": {
+      "frame": {
+        "x": 1,
+        "y": 66,
+        "w": 11,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 48
+      }
+    },
+    "rug.png": {
+      "frame": {
+        "x": 73,
+        "y": 496,
+        "w": 42,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 42,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 42,
+        "h": 16
+      }
+    },
+    "sectional-sofa.png": {
+      "frame": {
+        "x": 125,
+        "y": 267,
+        "w": 54,
+        "h": 31
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 54,
+        "h": 31
+      },
+      "sourceSize": {
+        "w": 54,
+        "h": 31
+      }
+    },
+    "sectional-sofa-back.png": {
+      "frame": {
+        "x": 122,
+        "y": 331,
+        "w": 54,
+        "h": 26
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 54,
+        "h": 26
+      },
+      "sourceSize": {
+        "w": 54,
+        "h": 26
+      }
+    },
+    "sectional-sofa-side.png": {
+      "frame": {
+        "x": 29,
+        "y": 115,
+        "w": 26,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 40
+      }
+    },
+    "sectional-sofa-side-flip.png": {
+      "frame": {
+        "x": 56,
+        "y": 115,
+        "w": 26,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 40
+      }
+    },
+    "serving-tray.png": {
+      "frame": {
+        "x": 75,
+        "y": 614,
+        "w": 20,
+        "h": 10
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 10
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 10
+      }
+    },
+    "serving-tray-side.png": {
+      "frame": {
+        "x": 74,
+        "y": 547,
+        "w": 14,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 14
+      }
+    },
+    "serving-tray-side-flip.png": {
+      "frame": {
+        "x": 89,
+        "y": 547,
+        "w": 14,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 14
+      }
+    },
+    "side-table.png": {
+      "frame": {
+        "x": 175,
+        "y": 434,
+        "w": 16,
+        "h": 20
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 20
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 20
+      }
+    },
+    "side-table-drawer-open.png": {
+      "frame": {
+        "x": 192,
+        "y": 434,
+        "w": 16,
+        "h": 20
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 20
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 20
+      }
+    },
+    "side-table-side.png": {
+      "frame": {
+        "x": 71,
+        "y": 434,
+        "w": 12,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 22
+      }
+    },
+    "side-table-side-flip.png": {
+      "frame": {
+        "x": 84,
+        "y": 434,
+        "w": 12,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 22
+      }
+    },
+    "sideboard.png": {
+      "frame": {
+        "x": 62,
+        "y": 410,
+        "w": 42,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 42,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 42,
+        "h": 22
+      }
+    },
+    "sideboard-door-open.png": {
+      "frame": {
+        "x": 15,
+        "y": 410,
+        "w": 46,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 46,
+        "h": 22
+      }
+    },
+    "sideboard-drawer-open.png": {
+      "frame": {
+        "x": 105,
+        "y": 410,
+        "w": 42,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 42,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 42,
+        "h": 22
+      }
+    },
+    "sideboard-side.png": {
+      "frame": {
+        "x": 31,
+        "y": 197,
+        "w": 14,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 36
+      }
+    },
+    "sideboard-side-flip.png": {
+      "frame": {
+        "x": 46,
+        "y": 197,
+        "w": 14,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 36
+      }
+    },
+    "small-storage-box.png": {
+      "frame": {
+        "x": 125,
+        "y": 602,
+        "w": 12,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 11
+      }
+    },
+    "small-storage-box-side.png": {
+      "frame": {
+        "x": 131,
+        "y": 589,
+        "w": 8,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 12
+      }
+    },
+    "small-storage-box-side-flip.png": {
+      "frame": {
+        "x": 140,
+        "y": 589,
+        "w": 8,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 12
+      }
+    },
+    "snack-bowl.png": {
+      "frame": {
+        "x": 110,
+        "y": 602,
+        "w": 14,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 11
+      }
+    },
+    "sofa.png": {
+      "frame": {
+        "x": 69,
+        "y": 359,
+        "w": 46,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 46,
+        "h": 24
+      }
+    },
+    "sofa-back.png": {
+      "frame": {
+        "x": 116,
+        "y": 359,
+        "w": 46,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 46,
+        "h": 24
+      }
+    },
+    "sofa-side.png": {
+      "frame": {
+        "x": 236,
+        "y": 115,
+        "w": 18,
+        "h": 38
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 38
+      }
+    },
+    "sofa-side-flip.png": {
+      "frame": {
+        "x": 1,
+        "y": 158,
+        "w": 18,
+        "h": 38
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 38
+      }
+    },
+    "soundbar.png": {
+      "frame": {
+        "x": 128,
+        "y": 625,
+        "w": 28,
+        "h": 7
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 7
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 7
+      }
+    },
+    "soundbar-side.png": {
+      "frame": {
+        "x": 232,
+        "y": 477,
+        "w": 7,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 7,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 7,
+        "h": 18
+      }
+    },
+    "soundbar-side-flip.png": {
+      "frame": {
+        "x": 240,
+        "y": 477,
+        "w": 7,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 7,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 7,
+        "h": 18
+      }
+    },
+    "speaker.png": {
+      "frame": {
+        "x": 142,
+        "y": 531,
+        "w": 10,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 15
+      }
+    },
+    "speaker-back.png": {
+      "frame": {
+        "x": 153,
+        "y": 531,
+        "w": 10,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 15
+      }
+    },
+    "speaker-side.png": {
+      "frame": {
+        "x": 55,
+        "y": 496,
+        "w": 8,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 17
+      }
+    },
+    "speaker-side-flip.png": {
+      "frame": {
+        "x": 64,
+        "y": 496,
+        "w": 8,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 17
+      }
+    },
+    "steaming-mug.png": {
+      "frame": {
+        "x": 189,
+        "y": 602,
+        "w": 8,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 11
+      }
+    },
+    "storage-basket.png": {
+      "frame": {
+        "x": 34,
+        "y": 562,
+        "w": 18,
+        "h": 13
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 13
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 13
+      }
+    },
+    "storage-basket-side.png": {
+      "frame": {
+        "x": 121,
+        "y": 562,
+        "w": 13,
+        "h": 13
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 13
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 13
+      }
+    },
+    "storage-basket-side-flip.png": {
+      "frame": {
+        "x": 135,
+        "y": 562,
+        "w": 13,
+        "h": 13
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 13
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 13
+      }
+    },
+    "string-lights.png": {
+      "frame": {
+        "x": 189,
+        "y": 589,
+        "w": 45,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 45,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 45,
+        "h": 11
+      }
+    },
+    "string-lights-on.png": {
+      "frame": {
+        "x": 1,
+        "y": 602,
+        "w": 45,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 45,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 45,
+        "h": 11
+      }
+    },
+    "subwoofer.png": {
+      "frame": {
+        "x": 40,
+        "y": 496,
+        "w": 14,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 17
+      }
+    },
+    "subwoofer-side.png": {
+      "frame": {
+        "x": 186,
+        "y": 477,
+        "w": 12,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 18
+      }
+    },
+    "subwoofer-side-flip.png": {
+      "frame": {
+        "x": 199,
+        "y": 477,
+        "w": 12,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 18
+      }
+    },
+    "succulent.png": {
+      "frame": {
+        "x": 140,
+        "y": 614,
+        "w": 10,
+        "h": 10
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 10
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 10
+      }
+    },
+    "sunburst-mirror.png": {
+      "frame": {
+        "x": 120,
+        "y": 434,
+        "w": 20,
+        "h": 20
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 20
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 20
+      }
+    },
+    "table-clock.png": {
+      "frame": {
+        "x": 100,
+        "y": 589,
+        "w": 10,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 12
+      }
+    },
+    "table-clock-side.png": {
+      "frame": {
+        "x": 173,
+        "y": 589,
+        "w": 7,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 7,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 7,
+        "h": 12
+      }
+    },
+    "table-clock-side-flip.png": {
+      "frame": {
+        "x": 181,
+        "y": 589,
+        "w": 7,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 7,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 7,
+        "h": 12
+      }
+    },
+    "table-lamp.png": {
+      "frame": {
+        "x": 197,
+        "y": 457,
+        "w": 14,
+        "h": 19
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 19
+      }
+    },
+    "table-lamp-on.png": {
+      "frame": {
+        "x": 212,
+        "y": 457,
+        "w": 14,
+        "h": 19
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 19
+      }
+    },
+    "table-runner.png": {
+      "frame": {
+        "x": 1,
+        "y": 625,
+        "w": 34,
+        "h": 8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 8
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 8
+      }
+    },
+    "tall-bookcase.png": {
+      "frame": {
+        "x": 83,
+        "y": 115,
+        "w": 24,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 40
+      }
+    },
+    "tall-bookcase-empty.png": {
+      "frame": {
+        "x": 108,
+        "y": 115,
+        "w": 24,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 40
+      }
+    },
+    "tall-bookcase-side.png": {
+      "frame": {
+        "x": 13,
+        "y": 66,
+        "w": 9,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 9,
+        "h": 48
+      }
+    },
+    "tall-bookcase-side-flip.png": {
+      "frame": {
+        "x": 23,
+        "y": 66,
+        "w": 9,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 9,
+        "h": 48
+      }
+    },
+    "tea-set.png": {
+      "frame": {
+        "x": 107,
+        "y": 576,
+        "w": 24,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 12
+      }
+    },
+    "tea-set-side.png": {
+      "frame": {
+        "x": 230,
+        "y": 514,
+        "w": 17,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 17,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 17,
+        "h": 15
+      }
+    },
+    "tea-set-side-flip.png": {
+      "frame": {
+        "x": 1,
+        "y": 531,
+        "w": 17,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 17,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 17,
+        "h": 15
+      }
+    },
+    "thermostat.png": {
+      "frame": {
+        "x": 138,
+        "y": 602,
+        "w": 11,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 11
+      }
+    },
+    "thermostat-side.png": {
+      "frame": {
+        "x": 186,
+        "y": 562,
+        "w": 6,
+        "h": 13
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "h": 13
+      },
+      "sourceSize": {
+        "w": 6,
+        "h": 13
+      }
+    },
+    "thermostat-side-flip.png": {
+      "frame": {
+        "x": 193,
+        "y": 562,
+        "w": 6,
+        "h": 13
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "h": 13
+      },
+      "sourceSize": {
+        "w": 6,
+        "h": 13
+      }
+    },
+    "throw-blanket.png": {
+      "frame": {
+        "x": 76,
+        "y": 602,
+        "w": 18,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 11
+      }
+    },
+    "throw-blanket-side.png": {
+      "frame": {
+        "x": 118,
+        "y": 531,
+        "w": 11,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 15
+      }
+    },
+    "throw-blanket-side-flip.png": {
+      "frame": {
+        "x": 130,
+        "y": 531,
+        "w": 11,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 15
+      }
+    },
+    "throw-pillow.png": {
+      "frame": {
+        "x": 1,
+        "y": 589,
+        "w": 13,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 12
+      }
+    },
+    "tissue-box.png": {
+      "frame": {
+        "x": 128,
+        "y": 614,
+        "w": 11,
+        "h": 10
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 10
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 10
+      }
+    },
+    "tissue-box-side.png": {
+      "frame": {
+        "x": 198,
+        "y": 602,
+        "w": 8,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 11
+      }
+    },
+    "tissue-box-side-flip.png": {
+      "frame": {
+        "x": 207,
+        "y": 602,
+        "w": 8,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 11
+      }
+    },
+    "turntable.png": {
+      "frame": {
+        "x": 151,
+        "y": 576,
+        "w": 18,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 12
+      }
+    },
+    "turntable-side.png": {
+      "frame": {
+        "x": 158,
+        "y": 547,
+        "w": 12,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 14
+      }
+    },
+    "turntable-side-flip.png": {
+      "frame": {
+        "x": 171,
+        "y": 547,
+        "w": 12,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 14
+      }
+    },
+    "tv-stand.png": {
+      "frame": {
+        "x": 1,
+        "y": 496,
+        "w": 38,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 38,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 38,
+        "h": 17
+      }
+    },
+    "tv-stand-drawer-open.png": {
+      "frame": {
+        "x": 1,
+        "y": 477,
+        "w": 38,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 38,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 38,
+        "h": 18
+      }
+    },
+    "tv-stand-side.png": {
+      "frame": {
+        "x": 90,
+        "y": 300,
+        "w": 14,
+        "h": 29
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 29
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 29
+      }
+    },
+    "tv-stand-side-flip.png": {
+      "frame": {
+        "x": 105,
+        "y": 300,
+        "w": 14,
+        "h": 29
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 29
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 29
+      }
+    },
+    "umbrella-stand.png": {
+      "frame": {
+        "x": 207,
+        "y": 385,
+        "w": 13,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 24
+      }
+    },
+    "upright-piano.png": {
+      "frame": {
+        "x": 172,
+        "y": 158,
+        "w": 34,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 36
+      }
+    },
+    "upright-piano-side.png": {
+      "frame": {
+        "x": 33,
+        "y": 66,
+        "w": 16,
+        "h": 46
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 46
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 46
+      }
+    },
+    "upright-piano-side-flip.png": {
+      "frame": {
+        "x": 50,
+        "y": 66,
+        "w": 16,
+        "h": 46
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 46
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 46
+      }
+    },
+    "vase.png": {
+      "frame": {
+        "x": 14,
+        "y": 514,
+        "w": 11,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 16
+      }
+    },
+    "vintage-radio.png": {
+      "frame": {
+        "x": 170,
+        "y": 576,
+        "w": 16,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 12
+      }
+    },
+    "vintage-radio-side.png": {
+      "frame": {
+        "x": 212,
+        "y": 477,
+        "w": 9,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 9,
+        "h": 18
+      }
+    },
+    "vintage-radio-side-flip.png": {
+      "frame": {
+        "x": 222,
+        "y": 477,
+        "w": 9,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 9,
+        "h": 18
+      }
+    },
+    "vinyl-crate.png": {
+      "frame": {
+        "x": 211,
+        "y": 514,
+        "w": 18,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 15
+      }
+    },
+    "vinyl-crate-side.png": {
+      "frame": {
+        "x": 92,
+        "y": 531,
+        "w": 12,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 15
+      }
+    },
+    "vinyl-crate-side-flip.png": {
+      "frame": {
+        "x": 105,
+        "y": 531,
+        "w": 12,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 15
+      }
+    },
+    "wall-calendar.png": {
+      "frame": {
+        "x": 224,
+        "y": 434,
+        "w": 14,
+        "h": 20
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 20
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 20
+      }
+    },
+    "wall-clock.png": {
+      "frame": {
+        "x": 178,
+        "y": 496,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      }
+    },
+    "wall-outlet.png": {
+      "frame": {
+        "x": 232,
+        "y": 602,
+        "w": 7,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 7,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 7,
+        "h": 11
+      }
+    },
+    "wall-sconce.png": {
+      "frame": {
+        "x": 26,
+        "y": 514,
+        "w": 11,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 16
+      }
+    },
+    "wall-sconce-on.png": {
+      "frame": {
+        "x": 38,
+        "y": 514,
+        "w": 11,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 16
+      }
+    },
+    "wall-sconce-side.png": {
+      "frame": {
+        "x": 212,
+        "y": 496,
+        "w": 13,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 16
+      }
+    },
+    "wall-sconce-side-flip.png": {
+      "frame": {
+        "x": 226,
+        "y": 496,
+        "w": 13,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 16
+      }
+    },
+    "wall-sconce-side-on.png": {
+      "frame": {
+        "x": 240,
+        "y": 496,
+        "w": 13,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 13,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 13,
+        "h": 16
+      }
+    },
+    "wall-shelf-long.png": {
+      "frame": {
+        "x": 200,
+        "y": 614,
+        "w": 40,
+        "h": 8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 40,
+        "h": 8
+      },
+      "sourceSize": {
+        "w": 40,
+        "h": 8
+      }
+    },
+    "wall-shelf-long-side.png": {
+      "frame": {
+        "x": 55,
+        "y": 359,
+        "w": 6,
+        "h": 25
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "h": 25
+      },
+      "sourceSize": {
+        "w": 6,
+        "h": 25
+      }
+    },
+    "wall-shelf-long-side-flip.png": {
+      "frame": {
+        "x": 62,
+        "y": 359,
+        "w": 6,
+        "h": 25
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "h": 25
+      },
+      "sourceSize": {
+        "w": 6,
+        "h": 25
+      }
+    },
+    "wall-tv.png": {
+      "frame": {
+        "x": 148,
+        "y": 410,
+        "w": 36,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 36,
+        "h": 22
+      }
+    },
+    "wall-tv-on.png": {
+      "frame": {
+        "x": 185,
+        "y": 410,
+        "w": 36,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 36,
+        "h": 22
+      }
+    },
+    "window.png": {
+      "frame": {
+        "x": 205,
+        "y": 300,
+        "w": 26,
+        "h": 27
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 27
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 27
+      }
+    },
+    "window-curtains.png": {
+      "frame": {
+        "x": 71,
+        "y": 234,
+        "w": 34,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 32
+      }
+    },
+    "window-curtains-closed.png": {
+      "frame": {
+        "x": 106,
+        "y": 234,
+        "w": 34,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 32
+      }
+    },
+    "window-curtains-closed-night.png": {
+      "frame": {
+        "x": 141,
+        "y": 234,
+        "w": 34,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 32
+      }
+    },
+    "window-curtains-night.png": {
+      "frame": {
+        "x": 176,
+        "y": 234,
+        "w": 34,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 32
+      }
+    },
+    "window-curtains-night-moon.png": {
+      "frame": {
+        "x": 211,
+        "y": 234,
+        "w": 34,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 32
+      }
+    },
+    "window-curtains-night-stars.png": {
+      "frame": {
+        "x": 1,
+        "y": 267,
+        "w": 34,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 32
+      }
+    },
+    "window-night.png": {
+      "frame": {
+        "x": 1,
+        "y": 331,
+        "w": 26,
+        "h": 27
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 27
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 27
+      }
+    },
+    "window-night-moon.png": {
+      "frame": {
+        "x": 28,
+        "y": 331,
+        "w": 26,
+        "h": 27
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 27
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 27
+      }
+    },
+    "window-night-stars.png": {
+      "frame": {
+        "x": 55,
+        "y": 331,
+        "w": 26,
+        "h": 27
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 27
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 27
+      }
+    },
+    "wine-set.png": {
+      "frame": {
+        "x": 195,
+        "y": 496,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      }
+    },
+    "wine-set-side.png": {
+      "frame": {
+        "x": 50,
+        "y": 514,
+        "w": 11,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 16
+      }
+    },
+    "wine-set-side-flip.png": {
+      "frame": {
+        "x": 62,
+        "y": 514,
+        "w": 11,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 16
+      }
+    },
+    "shadow-8x4.png": {
+      "frame": {
+        "x": 234,
+        "y": 625,
+        "w": 8,
+        "h": 4
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 4
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 4
+      }
+    },
+    "shadow-12x6.png": {
+      "frame": {
+        "x": 221,
+        "y": 625,
+        "w": 12,
+        "h": 6
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 6
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 6
+      }
+    },
+    "shadow-16x6.png": {
+      "frame": {
+        "x": 178,
+        "y": 625,
+        "w": 16,
+        "h": 6
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 6
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 6
+      }
+    },
+    "shadow-20x8.png": {
+      "frame": {
+        "x": 61,
+        "y": 625,
+        "w": 20,
+        "h": 8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 8
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 8
+      }
+    },
+    "shadow-24x8.png": {
+      "frame": {
+        "x": 36,
+        "y": 625,
+        "w": 24,
+        "h": 8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 8
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 8
+      }
+    },
+    "shadow-32x10.png": {
+      "frame": {
+        "x": 42,
+        "y": 614,
+        "w": 32,
+        "h": 10
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 10
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 10
+      }
+    },
+    "shadow-40x10.png": {
+      "frame": {
+        "x": 1,
+        "y": 614,
+        "w": 40,
+        "h": 10
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 40,
+        "h": 10
+      },
+      "sourceSize": {
+        "w": 40,
+        "h": 10
+      }
+    },
+    "shadow-48x12.png": {
+      "frame": {
+        "x": 58,
+        "y": 576,
+        "w": 48,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 12
+      }
+    },
+    "shadow-56x12.png": {
+      "frame": {
+        "x": 1,
+        "y": 576,
+        "w": 56,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 12
+      }
+    },
+    "shadow-64x14.png": {
+      "frame": {
+        "x": 182,
+        "y": 531,
+        "w": 64,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 14
+      }
+    }
+  },
+  "meta": {
+    "app": "junnolu",
+    "version": "1.0",
+    "image": "objects.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 256,
+      "h": 634
+    },
+    "scale": "1"
+  }
+}
