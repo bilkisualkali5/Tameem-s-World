@@ -878,3 +878,6 @@ body:not(.room-page) .birthday-scroll { font-size: 15px; }
     body:not(.room-page) { padding: 10px 8px 18px; }
     body:not(.room-page) .top-header { min-height: 220px; }
 }
+
+/* Return-to-home link on the Living Room page */
+.room-home-link{position:fixed;z-index:20;top:14px;left:14px;display:inline-block;padding:9px 12px;background:rgba(33,28,36,.88);border:1px solid #45d4bb;border-radius:4px;color:#68f0c9;text-decoration:none;font:700 10px 'Courier New',monospace;letter-spacing:.08em}.room-home-link:hover{color:#f1e4ce;background:rgba(80,27,42,.95)}

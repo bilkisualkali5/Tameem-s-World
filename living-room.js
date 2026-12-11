@@ -144,8 +144,8 @@ dialogueClose.addEventListener("click", () => {
 const welcomeMessage =
     "Well, well, well. Look who found his way here.\n\n" +
     "Welcome to your little corner of the universe. There's quite a bit to explore. " +
-    "But before you go wandering, I should probably tell you something about that……\n\n" +
-    "Gosh, it's hot in here, isn't it";
+    "But before you go wandering, you'll need a clue....\n\n" +
+    "Gosh, it's hot in here, isn't it?, I think you should find out why.";
 
 window.addEventListener("load", () => {
 
@@ -233,7 +233,7 @@ function openFireplace() {
 
     showDialogue(
         "THE FIREPLACE",
-        "Welcome, traveller. Sit, make yourself comfortable let me give you a clue"
+        "Welcome, traveller. Find a seat and make yourself comfortable while i tell you a tale"
     );
 
 }
@@ -249,7 +249,7 @@ function openSofa() {
 
     showDialogue(
         "THE GREEN SOFA",
-        "Thre seems to be an angry spirit that has not moved on, its hovering over you. Its vengeful and claims you killed it\n\nIts name is……Plant Baby?"
+        "Traveller, there seems to be an angry spirit latched onto your soul, it has not moved on and is vengeful as night. It says travller, that you killed it!!\n\nHe says his name is Plant Baby?"
     );
 
 }
@@ -265,7 +265,7 @@ function openPlant() {
 
     showDialogue(
         "PLANT BABY",
-        "Father, why did you let me die.\n\nI too wanted life and light."
+        "Father, why did you let me die.\n\nI too wanted life and light. And now i am trapped in this room, unable to grow or move. Where the only light i have is the light of a lamp i cannot reach. How Cruel you are father."
     );
 
 }
@@ -310,9 +310,11 @@ function openRiddle() {
 
     showDialogue(
         "A RIDDLE FOR THE TRAVELLER",
-        "I have no feet, yet I can take you places.\n\n" +
-        "I have no voice, yet I can tell you stories.\n\n" +
-        "I am not a door, but I can lead you somewhere new.\n\n" +
+        "Seven glowing orbs can summon a dragon.\n\n" +
+        "One boy's power can make the whole world believe.\n\n" +
+        "And somewhere on the pitch, someone is fighting to stand above the rest..\n\n" +
+        "But in this room, I need no wish, no quirk, and no special technique.\n\n" +
+        "Just one little switch.\n\n" +
         "What am I?"
     );
 

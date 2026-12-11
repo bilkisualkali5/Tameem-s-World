@@ -1,7 +1,7 @@
 
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxTDY0FzhnfX5CznlOSzA1maraMwjdypDzEWi1NV9vuqWu5m86LzfFXHpankU-2pG9B/exec";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxzIpv2Rxnr6oOijUUGD5bSEa0XVFrVF0Y-g9d9FRFaKKycZpVoDJZUqHE4RPoqBVsb/exec";
 
-const AVATARS = Array.from({length:18},(_,i)=>`/Tameem-s-World/assets/avatars/avatar-${String(i+1).padStart(2,'0')}.png`);
+const AVATARS = Array.from({length:18},(_,i)=>`assets/avatars/avatar-${String(i+1).padStart(2,"0")}.png`);
 
 const grid = document.getElementById("avatar-grid");
 
