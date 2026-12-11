@@ -66,8 +66,8 @@ if (birthdayAudio && musicButton) {
                 musicButton.textContent = "▶ PLAY BIRTHDAY SONG";
             }
         } catch (error) {
-            musicButton.textContent = "MUSIC FILE NOT FOUND";
-            console.log("Check your birthday music file.", error);
+            musicButton.textContent = "COULDN'T PLAY SONG — CHECK FILE";
+            console.error("Birthday song could not be played. Check the audio file path, filename, and browser console.", error);
         }
     });
 
