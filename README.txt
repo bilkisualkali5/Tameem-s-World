@@ -15,10 +15,9 @@ Take a look around
 The website is divided into different rooms, each with its own character and purpose.
 
 - The Homepage: The entrance to Tameem's World and your starting point for exploring.
-- The Living Room: The heart of the house. A place to settle in, explore, and find your way around.
-- The Memory Room: A collection of photographs, experiences, stories, and moments worth revisiting.
-- The Messages Room: A digital message wall where friends and visitors can leave notes, greetings, and messages.
-- The Art Room: A space for drawings, creative experiments, and other artistic pursuits.
+- The Living Room: The heart of the house. An interactive, game-inspired space where visitors can explore, discover hidden details, and find their way around.
+- The Memory Vault: A classified archive of photographs, experiences, and moments worth revisiting. Access is granted through a little identity checkpoint. What's the worst that could happen?
+- The Messages Room: A digital message wall where friends and visitors can leave notes, greetings, and messages. Messages are stored using Google Sheets and Google Apps Script.
 - The Journal: A home for written entries, thoughts, letters, and assorted musings.
 
 Each room has its own atmosphere, because a little variety never hurt anybody.
@@ -33,6 +32,8 @@ Behind the rooms, illustrations, and interactive elements is a combination of:
 - Google Apps Script
 - Google Sheets
 - GitHub Pages
+
+The website uses custom interactive elements, pixel-art-inspired visuals, audio, and a dynamically populated photograph gallery. The Messages Room connects to a Google Apps Script backend, with Google Sheets handling message storage.
 
 The goal is to keep things relatively simple while leaving plenty of room for experimentation and new features.
 
